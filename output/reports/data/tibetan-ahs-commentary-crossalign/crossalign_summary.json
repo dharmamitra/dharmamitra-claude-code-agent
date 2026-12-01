@@ -1,0 +1,608 @@
+{
+ "T_HIT": 0.84,
+ "MARGIN": 0.05,
+ "summary": [
+  {
+   "tib": "D4311",
+   "skt": "Aruṇadatta",
+   "sthana": "Ci",
+   "tib_chunks_with_skt_coverage": 1116,
+   "median_true": 0.805,
+   "median_base": 0.768,
+   "clear_match_pct": 16.2
+  },
+  {
+   "tib": "D4311",
+   "skt": "Aruṇadatta",
+   "sthana": "Ka",
+   "tib_chunks_with_skt_coverage": 162,
+   "median_true": 0.802,
+   "median_base": 0.782,
+   "clear_match_pct": 15.4
+  },
+  {
+   "tib": "D4311",
+   "skt": "Aruṇadatta",
+   "sthana": "Ni",
+   "tib_chunks_with_skt_coverage": 606,
+   "median_true": 0.788,
+   "median_base": 0.747,
+   "clear_match_pct": 8.1
+  },
+  {
+   "tib": "D4311",
+   "skt": "Aruṇadatta",
+   "sthana": "Sū",
+   "tib_chunks_with_skt_coverage": 1342,
+   "median_true": 0.788,
+   "median_base": 0.738,
+   "clear_match_pct": 8.9
+  },
+  {
+   "tib": "D4311",
+   "skt": "Aruṇadatta",
+   "sthana": "U",
+   "tib_chunks_with_skt_coverage": 1277,
+   "median_true": 0.798,
+   "median_base": 0.753,
+   "clear_match_pct": 14.3
+  },
+  {
+   "tib": "D4311",
+   "skt": "Aruṇadatta",
+   "sthana": "Śā",
+   "tib_chunks_with_skt_coverage": 324,
+   "median_true": 0.788,
+   "median_base": 0.725,
+   "clear_match_pct": 9.0
+  },
+  {
+   "tib": "D4311",
+   "skt": "Aruṇadatta (1928)",
+   "sthana": "Sū",
+   "tib_chunks_with_skt_coverage": 1334,
+   "median_true": 0.79,
+   "median_base": 0.743,
+   "clear_match_pct": 9.3
+  },
+  {
+   "tib": "D4311",
+   "skt": "Aruṇadatta (1928)",
+   "sthana": "Śā",
+   "tib_chunks_with_skt_coverage": 1,
+   "median_true": 0.719,
+   "median_base": null,
+   "clear_match_pct": 0.0
+  },
+  {
+   "tib": "D4311",
+   "skt": "Candranandana",
+   "sthana": "Sū",
+   "tib_chunks_with_skt_coverage": 1322,
+   "median_true": 0.794,
+   "median_base": 0.739,
+   "clear_match_pct": 12.5
+  },
+  {
+   "tib": "D4311",
+   "skt": "Candranandana",
+   "sthana": "Śā",
+   "tib_chunks_with_skt_coverage": 1,
+   "median_true": 0.705,
+   "median_base": null,
+   "clear_match_pct": 0.0
+  },
+  {
+   "tib": "D4311",
+   "skt": "Candranandana (Parāḍkar)",
+   "sthana": "U",
+   "tib_chunks_with_skt_coverage": 23,
+   "median_true": 0.815,
+   "median_base": 0.784,
+   "clear_match_pct": 13.0
+  },
+  {
+   "tib": "D4311",
+   "skt": "Hemādri",
+   "sthana": "Ci",
+   "tib_chunks_with_skt_coverage": 378,
+   "median_true": 0.791,
+   "median_base": 0.767,
+   "clear_match_pct": 6.9
+  },
+  {
+   "tib": "D4311",
+   "skt": "Hemādri",
+   "sthana": "Ka",
+   "tib_chunks_with_skt_coverage": 158,
+   "median_true": 0.771,
+   "median_base": 0.749,
+   "clear_match_pct": 4.4
+  },
+  {
+   "tib": "D4311",
+   "skt": "Hemādri",
+   "sthana": "Ni",
+   "tib_chunks_with_skt_coverage": 194,
+   "median_true": 0.764,
+   "median_base": 0.727,
+   "clear_match_pct": 4.1
+  },
+  {
+   "tib": "D4311",
+   "skt": "Hemādri",
+   "sthana": "Sū",
+   "tib_chunks_with_skt_coverage": 1338,
+   "median_true": 0.773,
+   "median_base": 0.732,
+   "clear_match_pct": 4.2
+  },
+  {
+   "tib": "D4311",
+   "skt": "Hemādri",
+   "sthana": "U",
+   "tib_chunks_with_skt_coverage": 1,
+   "median_true": 0.771,
+   "median_base": null,
+   "clear_match_pct": 0.0
+  },
+  {
+   "tib": "D4311",
+   "skt": "Hemādri",
+   "sthana": "Śā",
+   "tib_chunks_with_skt_coverage": 2,
+   "median_true": 0.763,
+   "median_base": null,
+   "clear_match_pct": 0.0
+  },
+  {
+   "tib": "D4311",
+   "skt": "Hemādri (1928)",
+   "sthana": "Sū",
+   "tib_chunks_with_skt_coverage": 1330,
+   "median_true": 0.774,
+   "median_base": 0.727,
+   "clear_match_pct": 4.3
+  },
+  {
+   "tib": "D4311",
+   "skt": "Hemādri (1928)",
+   "sthana": "Śā",
+   "tib_chunks_with_skt_coverage": 1,
+   "median_true": 0.704,
+   "median_base": null,
+   "clear_match_pct": 0.0
+  },
+  {
+   "tib": "D4312",
+   "skt": "Aruṇadatta",
+   "sthana": "Ci",
+   "tib_chunks_with_skt_coverage": 1443,
+   "median_true": 0.814,
+   "median_base": 0.779,
+   "clear_match_pct": 22.7
+  },
+  {
+   "tib": "D4312",
+   "skt": "Aruṇadatta",
+   "sthana": "Ka",
+   "tib_chunks_with_skt_coverage": 202,
+   "median_true": 0.806,
+   "median_base": 0.778,
+   "clear_match_pct": 18.3
+  },
+  {
+   "tib": "D4312",
+   "skt": "Aruṇadatta",
+   "sthana": "Ni",
+   "tib_chunks_with_skt_coverage": 680,
+   "median_true": 0.805,
+   "median_base": 0.763,
+   "clear_match_pct": 20.9
+  },
+  {
+   "tib": "D4312",
+   "skt": "Aruṇadatta",
+   "sthana": "Sū",
+   "tib_chunks_with_skt_coverage": 1909,
+   "median_true": 0.785,
+   "median_base": 0.759,
+   "clear_match_pct": 17.0
+  },
+  {
+   "tib": "D4312",
+   "skt": "Aruṇadatta",
+   "sthana": "U",
+   "tib_chunks_with_skt_coverage": 1585,
+   "median_true": 0.804,
+   "median_base": 0.766,
+   "clear_match_pct": 19.4
+  },
+  {
+   "tib": "D4312",
+   "skt": "Aruṇadatta",
+   "sthana": "Śā",
+   "tib_chunks_with_skt_coverage": 446,
+   "median_true": 0.799,
+   "median_base": 0.746,
+   "clear_match_pct": 21.3
+  },
+  {
+   "tib": "D4312",
+   "skt": "Aruṇadatta (1928)",
+   "sthana": "Sū",
+   "tib_chunks_with_skt_coverage": 1801,
+   "median_true": 0.792,
+   "median_base": 0.762,
+   "clear_match_pct": 19.3
+  },
+  {
+   "tib": "D4312",
+   "skt": "Candranandana",
+   "sthana": "Sū",
+   "tib_chunks_with_skt_coverage": 1793,
+   "median_true": 0.799,
+   "median_base": 0.759,
+   "clear_match_pct": 25.2
+  },
+  {
+   "tib": "D4312",
+   "skt": "Candranandana (Parāḍkar)",
+   "sthana": "U",
+   "tib_chunks_with_skt_coverage": 32,
+   "median_true": 0.844,
+   "median_base": 0.783,
+   "clear_match_pct": 43.8
+  },
+  {
+   "tib": "D4312",
+   "skt": "Hemādri",
+   "sthana": "Ci",
+   "tib_chunks_with_skt_coverage": 505,
+   "median_true": 0.797,
+   "median_base": 0.772,
+   "clear_match_pct": 9.5
+  },
+  {
+   "tib": "D4312",
+   "skt": "Hemādri",
+   "sthana": "Ka",
+   "tib_chunks_with_skt_coverage": 194,
+   "median_true": 0.781,
+   "median_base": 0.765,
+   "clear_match_pct": 4.1
+  },
+  {
+   "tib": "D4312",
+   "skt": "Hemādri",
+   "sthana": "Ni",
+   "tib_chunks_with_skt_coverage": 224,
+   "median_true": 0.779,
+   "median_base": 0.751,
+   "clear_match_pct": 7.6
+  },
+  {
+   "tib": "D4312",
+   "skt": "Hemādri",
+   "sthana": "Sū",
+   "tib_chunks_with_skt_coverage": 1902,
+   "median_true": 0.772,
+   "median_base": 0.753,
+   "clear_match_pct": 8.1
+  },
+  {
+   "tib": "D4312",
+   "skt": "Hemādri (1928)",
+   "sthana": "Sū",
+   "tib_chunks_with_skt_coverage": 1800,
+   "median_true": 0.776,
+   "median_base": 0.754,
+   "clear_match_pct": 8.1
+  }
+ ],
+ "head_to_head": [
+  {
+   "tib": "D4312",
+   "sthana": "Sū",
+   "works": "Aruṇadatta+Aruṇadatta (1928)+Candranandana+Hemādri+Hemādri (1928)",
+   "wins": {
+    "tie": 1238,
+    "Candranandana": 276,
+    "Aruṇadatta": 74,
+    "Aruṇadatta (1928)": 59,
+    "Hemādri (1928)": 45,
+    "Hemādri": 68
+   }
+  },
+  {
+   "tib": "D4312",
+   "sthana": "Sū",
+   "works": "Aruṇadatta+Hemādri",
+   "wins": {
+    "Aruṇadatta": 30,
+    "tie": 43,
+    "Hemādri": 57
+   }
+  },
+  {
+   "tib": "D4312",
+   "sthana": "Sū",
+   "works": "Aruṇadatta (1928)+Candranandana+Hemādri (1928)",
+   "wins": {
+    "tie": 15,
+    "Hemādri (1928)": 2,
+    "Aruṇadatta (1928)": 2,
+    "Candranandana": 2
+   }
+  },
+  {
+   "tib": "D4312",
+   "sthana": "Sū",
+   "works": "Aruṇadatta+Aruṇadatta (1928)+Candranandana+Hemādri (1928)",
+   "wins": {
+    "tie": 6,
+    "Candranandana": 2,
+    "Hemādri (1928)": 1
+   }
+  },
+  {
+   "tib": "D4312",
+   "sthana": "Sū",
+   "works": "Aruṇadatta+Aruṇadatta (1928)+Hemādri+Hemādri (1928)",
+   "wins": {
+    "tie": 4,
+    "Aruṇadatta (1928)": 2,
+    "Aruṇadatta": 2
+   }
+  },
+  {
+   "tib": "D4312",
+   "sthana": "Sū",
+   "works": "Hemādri+Hemādri (1928)",
+   "wins": {
+    "Hemādri": 2
+   }
+  },
+  {
+   "tib": "D4312",
+   "sthana": "Sū",
+   "works": "Aruṇadatta (1928)+Candranandana",
+   "wins": {
+    "Candranandana": 1
+   }
+  },
+  {
+   "tib": "D4312",
+   "sthana": "Sū",
+   "works": "Aruṇadatta+Aruṇadatta (1928)+Candranandana+Hemādri",
+   "wins": {
+    "Aruṇadatta": 2
+   }
+  },
+  {
+   "tib": "D4312",
+   "sthana": "Ni",
+   "works": "Aruṇadatta+Hemādri",
+   "wins": {
+    "Hemādri": 48,
+    "tie": 62,
+    "Aruṇadatta": 113
+   }
+  },
+  {
+   "tib": "D4312",
+   "sthana": "Ci",
+   "works": "Aruṇadatta+Hemādri",
+   "wins": {
+    "tie": 166,
+    "Aruṇadatta": 238,
+    "Hemādri": 101
+   }
+  },
+  {
+   "tib": "D4312",
+   "sthana": "Ka",
+   "works": "Aruṇadatta+Hemādri",
+   "wins": {
+    "Aruṇadatta": 93,
+    "tie": 66,
+    "Hemādri": 34
+   }
+  },
+  {
+   "tib": "D4312",
+   "sthana": "U",
+   "works": "Aruṇadatta+Candranandana (Parāḍkar)",
+   "wins": {
+    "tie": 1,
+    "Candranandana (Parāḍkar)": 2
+   }
+  },
+  {
+   "tib": "D4311",
+   "sthana": "Sū",
+   "works": "Aruṇadatta+Aruṇadatta (1928)+Candranandana+Hemādri+Hemādri (1928)",
+   "wins": {
+    "tie": 924,
+    "Candranandana": 167,
+    "Hemādri": 43,
+    "Aruṇadatta (1928)": 57,
+    "Aruṇadatta": 50,
+    "Hemādri (1928)": 43
+   }
+  },
+  {
+   "tib": "D4311",
+   "sthana": "Sū",
+   "works": "Aruṇadatta+Hemādri",
+   "wins": {
+    "tie": 11,
+    "Hemādri": 7,
+    "Aruṇadatta": 13
+   }
+  },
+  {
+   "tib": "D4311",
+   "sthana": "Sū",
+   "works": "Aruṇadatta (1928)+Candranandana+Hemādri (1928)",
+   "wins": {
+    "tie": 10,
+    "Hemādri (1928)": 3,
+    "Candranandana": 4,
+    "Aruṇadatta (1928)": 2
+   }
+  },
+  {
+   "tib": "D4311",
+   "sthana": "Sū",
+   "works": "Aruṇadatta+Aruṇadatta (1928)+Hemādri",
+   "wins": {
+    "tie": 1
+   }
+  },
+  {
+   "tib": "D4311",
+   "sthana": "Sū",
+   "works": "Aruṇadatta+Candranandana+Hemādri+Hemādri (1928)",
+   "wins": {
+    "Aruṇadatta": 1,
+    "tie": 1
+   }
+  },
+  {
+   "tib": "D4311",
+   "sthana": "Sū",
+   "works": "Aruṇadatta+Aruṇadatta (1928)+Candranandana+Hemādri",
+   "wins": {
+    "tie": 1,
+    "Aruṇadatta": 1
+   }
+  },
+  {
+   "tib": "D4311",
+   "sthana": "Sū",
+   "works": "Aruṇadatta+Aruṇadatta (1928)+Hemādri+Hemādri (1928)",
+   "wins": {
+    "tie": 7,
+    "Aruṇadatta": 2,
+    "Aruṇadatta (1928)": 3
+   }
+  },
+  {
+   "tib": "D4311",
+   "sthana": "Sū",
+   "works": "Aruṇadatta+Aruṇadatta (1928)+Candranandana+Hemādri (1928)",
+   "wins": {
+    "tie": 4,
+    "Aruṇadatta": 2,
+    "Candranandana": 1
+   }
+  },
+  {
+   "tib": "D4311",
+   "sthana": "Sū",
+   "works": "Aruṇadatta+Aruṇadatta (1928)+Candranandana",
+   "wins": {
+    "tie": 2
+   }
+  },
+  {
+   "tib": "D4311",
+   "sthana": "Sū",
+   "works": "Aruṇadatta+Aruṇadatta (1928)",
+   "wins": {
+    "Aruṇadatta (1928)": 1
+   }
+  },
+  {
+   "tib": "D4311",
+   "sthana": "Sū",
+   "works": "Aruṇadatta (1928)+Candranandana+Hemādri+Hemādri (1928)",
+   "wins": {
+    "Hemādri": 1,
+    "Aruṇadatta (1928)": 1,
+    "tie": 3
+   }
+  },
+  {
+   "tib": "D4311",
+   "sthana": "Sū",
+   "works": "Hemādri+Hemādri (1928)",
+   "wins": {
+    "Hemādri": 1
+   }
+  },
+  {
+   "tib": "D4311",
+   "sthana": "Sū",
+   "works": "Aruṇadatta (1928)+Candranandana",
+   "wins": {
+    "Aruṇadatta (1928)": 1
+   }
+  },
+  {
+   "tib": "D4311",
+   "sthana": "Śā",
+   "works": "Aruṇadatta+Aruṇadatta (1928)+Candranandana+Hemādri+Hemādri (1928)",
+   "wins": {
+    "Hemādri": 1
+   }
+  },
+  {
+   "tib": "D4311",
+   "sthana": "Śā",
+   "works": "Aruṇadatta+Hemādri",
+   "wins": {
+    "Aruṇadatta": 1
+   }
+  },
+  {
+   "tib": "D4311",
+   "sthana": "Ni",
+   "works": "Aruṇadatta+Hemādri",
+   "wins": {
+    "Aruṇadatta": 105,
+    "Hemādri": 30,
+    "tie": 57
+   }
+  },
+  {
+   "tib": "D4311",
+   "sthana": "Ci",
+   "works": "Aruṇadatta+Hemādri",
+   "wins": {
+    "Aruṇadatta": 193,
+    "Hemādri": 68,
+    "tie": 117
+   }
+  },
+  {
+   "tib": "D4311",
+   "sthana": "Ka",
+   "works": "Aruṇadatta+Hemādri",
+   "wins": {
+    "tie": 32,
+    "Aruṇadatta": 98,
+    "Hemādri": 26
+   }
+  },
+  {
+   "tib": "D4311",
+   "sthana": "U",
+   "works": "Aruṇadatta+Hemādri",
+   "wins": {
+    "tie": 1
+   }
+  },
+  {
+   "tib": "D4311",
+   "sthana": "U",
+   "works": "Aruṇadatta+Candranandana (Parāḍkar)",
+   "wins": {
+    "Aruṇadatta": 1,
+    "Candranandana (Parāḍkar)": 1,
+    "tie": 1
+   }
+  }
+ ]
+}

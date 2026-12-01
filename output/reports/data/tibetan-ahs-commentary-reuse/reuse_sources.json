@@ -1,0 +1,153 @@
+{
+ "K": 20,
+ "minrun": 40,
+ "pct_letters_quoting": {
+  "Candranandana Sū (1928)": {
+   "Caraka": 0.41,
+   "Suśruta": 0.34,
+   "Aṣṭāṅgasaṃgraha": 1.82,
+   "Cakrapāṇi (Āyurvedadīpikā)": 0.12,
+   "Jejjaṭa (Nirantarapadavyākhyā)": 0.01,
+   "Mādhavanidāna": 0.02,
+   "Nighaṇṭus": 0.02,
+   "AHS root": 0.38
+  },
+  "Aruṇadatta Sū (1928)": {
+   "Caraka": 1.46,
+   "Suśruta": 0.22,
+   "Aṣṭāṅgasaṃgraha": 2.06,
+   "Cakrapāṇi (Āyurvedadīpikā)": 1.62,
+   "Jejjaṭa (Nirantarapadavyākhyā)": 0.0,
+   "Mādhavanidāna": 0.01,
+   "Nighaṇṭus": 0.02,
+   "AHS root": 0.5
+  },
+  "Hemādri Sū (1928)": {
+   "Caraka": 1.31,
+   "Suśruta": 0.68,
+   "Aṣṭāṅgasaṃgraha": 15.06,
+   "Cakrapāṇi (Āyurvedadīpikā)": 0.36,
+   "Jejjaṭa (Nirantarapadavyākhyā)": 0.03,
+   "Mādhavanidāna": 0.06,
+   "Nighaṇṭus": 0.0,
+   "AHS root": 0.66
+  },
+  "Aruṇadatta Ni/Ci/Ka/Śā (Parāḍkar, Hemādri's chapters)": {
+   "Caraka": 0.47,
+   "Suśruta": 0.04,
+   "Aṣṭāṅgasaṃgraha": 2.11,
+   "Cakrapāṇi (Āyurvedadīpikā)": 0.4,
+   "Jejjaṭa (Nirantarapadavyākhyā)": 0.0,
+   "Mādhavanidāna": 0.01,
+   "Nighaṇṭus": 0.0,
+   "AHS root": 0.78
+  },
+  "Hemādri Ni/Ci/Ka/Śā (Parāḍkar)": {
+   "Caraka": 3.13,
+   "Suśruta": 0.89,
+   "Aṣṭāṅgasaṃgraha": 12.12,
+   "Cakrapāṇi (Āyurvedadīpikā)": 0.28,
+   "Jejjaṭa (Nirantarapadavyākhyā)": 0.0,
+   "Mādhavanidāna": 1.41,
+   "Nighaṇṭus": 0.0,
+   "AHS root": 1.01
+  },
+  "Aruṇadatta whole (Parāḍkar)": {
+   "Caraka": 0.64,
+   "Suśruta": 0.2,
+   "Aṣṭāṅgasaṃgraha": 2.29,
+   "Cakrapāṇi (Āyurvedadīpikā)": 0.33,
+   "Jejjaṭa (Nirantarapadavyākhyā)": 0.0,
+   "Mādhavanidāna": 0.02,
+   "Nighaṇṭus": 0.0,
+   "AHS root": 0.77
+  }
+ },
+ "same_verse_same_source": {
+  "Caraka: Candranandana∩Aruṇadatta": [
+   15,
+   34,
+   6
+  ],
+  "Caraka: Candranandana∩Hemādri": [
+   15,
+   33,
+   2
+  ],
+  "Caraka: Aruṇadatta∩Hemādri": [
+   34,
+   33,
+   2
+  ],
+  "Suśruta: Candranandana∩Aruṇadatta": [
+   10,
+   12,
+   4
+  ],
+  "Suśruta: Candranandana∩Hemādri": [
+   10,
+   32,
+   1
+  ],
+  "Suśruta: Aruṇadatta∩Hemādri": [
+   12,
+   32,
+   2
+  ],
+  "Aṣṭāṅgasaṃgraha: Candranandana∩Aruṇadatta": [
+   54,
+   78,
+   21
+  ],
+  "Aṣṭāṅgasaṃgraha: Candranandana∩Hemādri": [
+   54,
+   163,
+   21
+  ],
+  "Aṣṭāṅgasaṃgraha: Aruṇadatta∩Hemādri": [
+   78,
+   163,
+   26
+  ],
+  "Cakrapāṇi (Āyurvedadīpikā): Candranandana∩Aruṇadatta": [
+   5,
+   13,
+   1
+  ],
+  "Cakrapāṇi (Āyurvedadīpikā): Candranandana∩Hemādri": [
+   5,
+   14,
+   0
+  ],
+  "Cakrapāṇi (Āyurvedadīpikā): Aruṇadatta∩Hemādri": [
+   13,
+   14,
+   1
+  ],
+  "Jejjaṭa (Nirantarapadavyākhyā): Candranandana∩Hemādri": [
+   1,
+   1,
+   0
+  ],
+  "Mādhavanidāna: Candranandana∩Aruṇadatta": [
+   2,
+   1,
+   0
+  ],
+  "Mādhavanidāna: Candranandana∩Hemādri": [
+   2,
+   4,
+   0
+  ],
+  "Mādhavanidāna: Aruṇadatta∩Hemādri": [
+   1,
+   4,
+   0
+  ],
+  "Nighaṇṭus: Candranandana∩Aruṇadatta": [
+   1,
+   2,
+   0
+  ]
+ }
+}

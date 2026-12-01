@@ -1,0 +1,1461 @@
+{
+ "params": {
+  "K": 24,
+  "GAP": 6,
+  "MINRUN": 40
+ },
+ "pairs": [
+  {
+   "A": "Aruṇadatta Sū",
+   "B": "Candranandana Sū",
+   "letters_A": 464692,
+   "pct_mula": 0.04,
+   "pct_source": 0.24,
+   "pct_comm": 10.09,
+   "pct_mula_same_verse": 77.7,
+   "pct_source_same_verse": 100.0,
+   "pct_comm_same_verse": 99.6,
+   "runs_comm": 320,
+   "runs_comm_ge100": 126,
+   "examples": [
+    {
+     "len": 1061,
+     "verse": "Sū.6.107",
+     "same_verse": true,
+     "text": "ktakaṭutiktarasāśītākaphapitavināśinīvipākemadhurālabdhītaskarāgulikāsmṛtetisurasohidhmādighnapūtigadhadaurgadhyasaurabhyotpādanādvatisumukhakaṭupatrākhyakicidvidāhīgaraśophaucahatiādikārdravānikāniktamadhurāmṛtralānapitacanakarotilaśunotitīkṣṇotyuṣṇavaryakaṭupākaramasarabhedīhṛdyādiguṇayuktaścakilā"
+    },
+    {
+     "len": 993,
+     "verse": "Sū.7.48",
+     "same_verse": true,
+     "text": "pathyapādenapādapādenavātyajetekadvitryatarīkṛtamitikriyāviśeṣaṇatvādatranapusakaligatvamadhunaitadevaspaṣṭīkṛtyocyateapathyātpāṭalatrīhyāderabhyastātpādamekatyaktvānucitātpathyādvaktaśālyādestamevapādadatvācatuṣpātvasapādyayojyamevamannakālamekamativāhayetevapādenāpathyamabhyastatyaktabhavatipathya"
+    },
+    {
+     "len": 849,
+     "verse": "Sū.1.24",
+     "same_verse": true,
+     "text": "ādayasnigdhābhavatisādhāraṇapunarubhayalakṣaṇomadhyapatitovyāmiśrarūpasacasamamalovātādisamadoṣaatradoṣāevamalaśabdenoktāvakṣyatihidehasyamalinīkaraṇādāhāramalatvācamalākālodvividhakṣaṇādilakṣaṇovyādhyavasthālakṣaṇaścabheṣajasyauṣadhasyayogakarotitadarthasapādanasāmarthyakarotītyarthabheṣajasyayogob"
+    },
+    {
+     "len": 826,
+     "verse": "Sū.6.117",
+     "same_verse": true,
+     "text": "tamāphalotamāgostanīparyāyādrākṣāvṛṣyādiguṇayuktāsakaṣāyāīṣatkaṣāyāanirīkṣayātāhatiudāvartaharatvacarakamuninātāuktatacasnigdhatvavṛṣyatvasṛṣṭaviṣmūtratvenehoktāmabhyāsācadrākṣāṇāguṇahīnatvadeśāvanurokalpyamudriktamatiriktapitayeṣātāstathāvidhānatrīdoṣānmadhuradāḍimajayatimadhurasyapūrekathanaprādhā"
+    },
+    {
+     "len": 788,
+     "verse": "Sū.7.59",
+     "same_verse": true,
+     "text": "aparipuṣṭatvādatiraukṣyabhavatirātrayaścanidrāsamāptyayogyāalpābhavatidivāsvapnaścasatarpakagrīṣmādaparasmikālekaphapitakarasocityatvādhetuprabhāvasyabhāṣyādiklātādīnmuktvāvarjayitvātenaitaduktabhavatigrīṣmādaparasminnapikālesvapnaeṣāhitaevayānamaśvādikṣatakhaḍgādichinnaabhihatolaguḍādināsvapnocitāś"
+    },
+    {
+     "len": 723,
+     "verse": "Sū.1.31",
+     "same_verse": true,
+     "text": "pūrṇesatigraheṣvanuguṇeṣvitigrahāsūryādayasteṣvanuguṇeṣvanukūlarāśisthiteṣuśobhanasthānagateṣusatsuekadoṣamārgaitidoṣaścamārgaścadoṣamārgamekadoṣamārgayasyasatathoktadoṣovātādimārgastrividhaśākhādirvakṣyamāṇobāhyābhyataramadhyabhedenatenaikenavātādīnāmayatamenadoṣeṇayojātonadvābhyātribhirvātathaiken"
+    },
+    {
+     "len": 684,
+     "verse": "Sū.1.35",
+     "same_verse": true,
+     "text": "bhūpairājabhirdviṣṭavaidyārājānaścayadviṣatitathāteṣādviṣaśatrubhiṣagbhūpāyodveṣṭitamapityajetdviṣaśatrucātmanahīnopakaraṇamitiupakaraṇavikalahīnacikitsāgavyagrakāryabahulamayakāryāpekṣiṇakāryātarāsaktacetasamavidheyabhiṣajatadājñāyonakarotitamapityajetgatāyuṣaparikṣīṇajīvitacaḍasahasāpakārakaraṇabu"
+    },
+    {
+     "len": 647,
+     "verse": "Sū.1.26",
+     "same_verse": true,
+     "text": "smṛtideśakālādīnāparigrahamanodoṣasamuthakāmādijarogārthaparaśabdoviśeṣaṇatvenanirdiṣṭacikitsitasyarogopaśamalakṣaṇasyapādacatuṣṭayamagacatuṣṭayamuktapratyekatacaturguṇamevaṣoḍaśaguṇacikitsitabheṣajabhiṣajobhāṣatebhiṣajaivatasyaprādhāyādagrenirdeśatathācāgamayoktāprayoktāśāstācapradhānobhiṣagatratut"
+    },
+    {
+     "len": 543,
+     "verse": "Sū.1.31",
+     "same_verse": true,
+     "text": "edomajādāvanūpadeśeśītartāvāturovātaprakṛtistasyakupitapitasukhasādhyamitiatulyadūṣyoyathāśleṣmaṇāśītenaraktamuṣṇadūṣitamatulyadeśovyādhiryathāanūpadeśepitasabhūtaatulyarturyathāśaradikaphodbhavaatulyaprakṛtiryathāpitaprakṛteśleṣmodbhavovyādhinavatulyadūṣyadeśartuprakṛtitvādasaukṛchrasādhyoyathāvāyā"
+    },
+    {
+     "len": 541,
+     "verse": "Sū.6.78",
+     "same_verse": true,
+     "text": "amunināḍapyuktapaṭolapatrapitadhavallīcāsyakaphāpahāphalatridoṣaśamanamūlacāsyavirecanamitibṛhatīdvayasthūlabṛhatīmahoṭikākhyākṣudrabṛhatīkaṭakārikākhyātadetadubhayapitakaramapridīpanaśakrudādīnābhedanavātaghnacavṛṣachardikāsauhatiraktapitacātyarthajayatikāravelamīṣadrasekaṭukamagnidīptikaramatilleṣ"
+    },
+    {
+     "len": 533,
+     "verse": "Sū.7.26",
+     "same_verse": true,
+     "text": "uyuktairvamanatasyasnehayitvāvirecanapakāśayagatevamitasyaivanīlinīphalayuktenaghṛvirecanamevaviṣabhuktāyapusaūrdhvamadhaścaśudhāyakālesūkṣmamatirukṣaṇatāracūrṇasamākṣikadadyātkibhūtahṛdviśodhanahṛdayaśodhayedityarthaviṣabhuktāyetyāhitāgyāditvātparanipātakālaityupalakṣaṇadeśasātsyāgyādīyapekṣetetyar"
+    },
+    {
+     "len": 526,
+     "verse": "Sū.6.83",
+     "same_verse": true,
+     "text": "īrakākhyaśītavīryorūkṣasvādupākarasolaghumedādināśanaścamujātavātapitavrasnigdhādiguṇayutamatiśukrakṛcapālakyāgurvītathāsarāśakradādibhedinītuśabdapichilaśleṣmalahimādīnāsagrahoktānāsamucayārthatathācoktasagrahepālakyāpichilāgurvīśleṣmalābhedinīhimetimṛṇālādirūkṣasagrahaṇaśītavīryagurucamṛṇāladvivid"
+    },
+    {
+     "len": 508,
+     "verse": "Sū.1.43",
+     "same_verse": true,
+     "text": "sthānamataūrdhvakalpasthānamnaatrakalpevamanakalpavirecanakalpavamanavirecanavyāpatsidhivastikalpavastivyāpatsidhiṣaṣṭhomeṣajakalpaityevaṣaḍadhyāyākalpasidhisthānambālopacaraṇīyabālāmayapratiṣedhabālaprahapratiṣedhabhūtavijñānīyabhūtapratiṣedhaunmādapratiṣedhaapasmārapratiṣedhavartmarogavijñānīyavar"
+    },
+    {
+     "len": 502,
+     "verse": "Sū.6.143",
+     "same_verse": true,
+     "text": "kedāragatajīrṇatayātipurāṇatvenahīnavīryanaṣṭaśaktievavidhadhāyatyajetathāśākamapityajetkīdṛśarūkṣasidhanisvehasidhamityarthaathavārūkṣeṇakājikādināsidharūkṣasidhamakomalajaṭaresajātarasamaparipūrṇarasasvarūpamityarthatadvachuṣkatathaivaśuṣkaśākamapyasajātarasatyajetayatramūlakātśuṣkamūlakabhajedeva"
+    },
+    {
+     "len": 498,
+     "verse": "Sū.7.48",
+     "same_verse": true,
+     "text": "yamevamekenāpathyaṣoḍaśāśotarīkṛtatatastṛtīyepyucitādapathyātpādapādadvayamapāsyānucitātpathyātpādapādadvayadatvācatuṣpātvasapādyasevyatataścaturthepacamevānakālesarvamapathyabhojyamevakāladvayenapādapādadvayamapathyasyātarīkṛtatataṣaṣṭhenakālenucitātpathyātpādapādatrayamucitādapathyātpādapādāstrayo"
+    },
+    {
+     "len": 491,
+     "verse": "Sū.7.63",
+     "same_verse": true,
+     "text": "atīkṣṇavamanādibhirnidrāyānāśobhavatiśleṣmālyasyadhātoratiśayenāpacayātnidrānāśādagamardādayovātothāścarogāsyuyataścasayaksevitāyānidrāyāasayaksevitāyāścānataroktāguṇādoṣāatosmādhetokālānatikrameṇasātyatoyāmadvayatrayavāniśinidrābhajetasātyājāgarādardhenasvapnaiṣyatekitarhiyoyāvatakālamucitasvapitit"
+    },
+    {
+     "len": 485,
+     "verse": "Sū.7.68",
+     "same_verse": true,
+     "text": "tugrāyadharmasevetidarśanārthamataevānataramāhabrahmacaryaratenidrāsvakālanātivartateitibrahmacaryaratasyāpyunugatomaithunābhilāṣonidrānāśayedityāhagrāyasukhenispṛhacetoyasyasatasyatathāsatoṣatṛptasyagrāyadharmestrīpusapogaviṣayenutānāstriyatyajedutānābhajedityarthatathārajasvalatvādiyutātyajetduṣṭa"
+    },
+    {
+     "len": 473,
+     "verse": "Sū.6.98",
+     "same_verse": true,
+     "text": "tasyākurāvahnidīpanākaphavātaghnāsarāścaśatāvaryāakurāprarohāstiktarasāvṛṣṇāśukrakṛtastridoṣaghnāścavaśakarīrovaśākurorukṣovidāhīvātapitakṛtpatūrodīpanastiktarasaplīhādijitpatūromatsyākṣakakāsamadesarakṛyādīścanāśayatiutkledasrotasāmāliyenārdratvamsārṣapaśākaguruṣṇavīryatathāśakṛnmūtranmūtracabadhnā"
+    },
+    {
+     "len": 471,
+     "verse": "Sū.6.157",
+     "same_verse": true,
+     "text": "avanakaṭutiktatathākaphakaṣāyamadhuratvācahetipitaharītakotayāharītakyātulyavartataititṛtīyātādvatiharītakīsamānaguṇamāmalakamityarthaviśeṣatvasyāhaabhayoṣṇedaśītaśītavīryatathālamalarasapitakaphacetikṛṣṇātreyastvāmalakatridoṣadhnacākhyatyathāalabhāvājayedvātapitamādhuryaśaityatakapharūkṣakaṣāyatvād"
+    },
+    {
+     "len": 467,
+     "verse": "Sū.7.29",
+     "same_verse": true,
+     "text": "opamavidyātvigaravadvirudhāhārāapivyādhimṛtyuhetavaityarthatacoktasagrahevisphoṭagulmamadavidradhimehayakṣametaolasmṛtimatīdriyacitanāśakuryādvirudhamaśaneamasrapitamaṣṭaugadāścamahatovipavacamṛtyumitiāmiṣamāsamānūpamahāmṛgavāricaravāriśayākhyamāṣādibhisaptabhisahavirudhyateānūpeṣvapimadhyeviśeṣādat"
+    },
+    {
+     "len": 453,
+     "verse": "Sū.1.31",
+     "same_verse": true,
+     "text": "alpānihetvagrarūparūpāṇiyasyasatathāvidhaheturnidānamagrarūpapūrvarūparūpalakṣaṇametāyalpāniyasyaanupadravaitinavidyateupadravoyasyotpannasyavyādheranatarajāyateyoyovyādhirnatallakṣaṇabhūtopradhānonayathāsvalakṣaṇastadupakramanirodhakasaupadravatathācāgamavyādherupariyovyādhirbhavatyutarakālajaupakr"
+    },
+    {
+     "len": 452,
+     "verse": "Sū.7.47",
+     "same_verse": true,
+     "text": "atacavirudhamapinapīḍāyaiitiyojyamapathyamahitamannapānavāyallaghanaplavanajāgaraṇasvapnādikavāceṣṭitamahitamabhyastatatpādenacaturthāśenatyajedahitaphalatvātadhiśarīrocitamadhyapathyatvādudakedoṣāyasapadyatenaguṇāyayaditutadapathyamabhyastatathāsātmībhūtayasminnaturthāśenāpityajyamāneśarīrabādhāśak"
+    },
+    {
+     "len": 431,
+     "verse": "Sū.1.48",
+     "same_verse": true,
+     "text": "evametecatvāriśadadhyāyāutaratatrataditibālasyaparāmarśadvaudvāvitivartmanidvausadhaudvauyathāsakhyenatrayaitidṛktamoliganāśeṣupratyekamekaikagrathyādikṣudrogaguhyarogeṣupṛthagdvayapratyekadvaudvauanapatyānāmaprajānāpusācatvāriśodhyāyovījapoṣaṇaśukravṛdhiheturitiathetisarveṣvadhyāyeṣumagalārthamāgal"
+    },
+    {
+     "len": 430,
+     "verse": "Sū.7.50",
+     "same_verse": true,
+     "text": "doṣāapathyābhyāsajākrameṇapūrvoktenāpacitākṣayanītāguṇāścapathyopayogajākrameṇapūrvoktenaivopacitāvṛdhinītāsatapuruṣāṇāyathāsakhyamapunarbhāvayātidoṣāguṇāścāprakapyāsthirābhavatidoṣāṇāmahitairāhārādibhirdūṣaṇakartuvidvāpaḍitonārhatinayujyatekibhūtānāmatyatamatiśayenasanidhānanikaṭatvayeṣādoṣāṇātaeva"
+    },
+    {
+     "len": 400,
+     "verse": "Sū.1.14",
+     "same_verse": true,
+     "text": "somātmānodravyaviśeṣāsauyadhātvekakāraṇānisnehabalapustvaujāsimarīcapacakolabhallātakādayobudhimedhāyādīsavardhayatiguṇataścocamocakharjurāṇipārthivānidravyatonirdiṣṭāyapiśleṣmāṇamudakātmakamabhivardhayatisnigdhaguruśītādiguṇasāmāyātkarmāpitrividhakāyavāṅmanovyāpārātmakatatrakāyikānidhāvanalaghanapl"
+    }
+   ]
+  },
+  {
+   "A": "Candranandana Sū",
+   "B": "Aruṇadatta Sū",
+   "letters_A": 437923,
+   "pct_mula": 0.05,
+   "pct_source": 0.23,
+   "pct_comm": 11.07,
+   "pct_mula_same_verse": 81.0,
+   "pct_source_same_verse": 94.3,
+   "pct_comm_same_verse": 96.7,
+   "runs_comm": 366,
+   "runs_comm_ge100": 145,
+   "examples": [
+    {
+     "len": 848,
+     "verse": "Sū.7.48",
+     "same_verse": true,
+     "text": "īhyāderabhyastātpādamekatyaktvānucitātpathyādktaśālyādestamevapādadatvācatuṣpātvasapādyayojyamevamannakālamekamativāhayetevapādenāpathyamabhyastatyaktabhavatipathyacānucitaniṣevitabhavatitathādvitīyenakālesarvamapathyayojanīyamevamekenānnakālenāpathyapādotarīkṛtatatastṛtīyepyucitādapathyātpādadvayam"
+    },
+    {
+     "len": 833,
+     "verse": "Sū.6.117",
+     "same_verse": true,
+     "text": "tamāphalotamāgostanīparyāyādrākṣāsāvṛṣyādiguṇayuktāsakaṣāyāīṣatkaṣāyāanilādīkṣayātāhatiudāvartaharatvacarakamunināasyāuktatacasnigdhatvavṛṣyatvasṛṣṭaviṣmūtratvenehoktāmabhyāsācadrākṣāṇāguṇahīnatvadeśāvanurodhākalpyamudriktamatiriktapitayeṣātāstathāvidhānatrīdoṣānmadhuradāḍimajayetmadhurasyapūrekatha"
+    },
+    {
+     "len": 828,
+     "verse": "Sū.6.107",
+     "same_verse": true,
+     "text": "ktakaṭutiktarasāśītākaphapitavināśitīvipākemadhurālabdhītaskarāgulikāsmṛtāitisurasohidhmādighnapūtigadhodaurgadhyasaurabhyotpādanādvatisumukhakaṭupatrākhyakicidvidāhīgaraśophaucahatiādikārdravānikāniktamadhurāmṛtralānapitacanakarotilaśunotitīkṣṇotyuṣṇavaryakaṭupākaramasarabhedīhṛdyādiguṇayuktaścakil"
+    },
+    {
+     "len": 788,
+     "verse": "Sū.7.59",
+     "same_verse": true,
+     "text": "aparipuṣṭatvādatiraukṣyabhavatirātrayaścanidrāsamāptyayogyāalpābhavatidivāsvapnaścasatarpakagrīṣmādaparasmikālekaphapitakarasocityatvādhetuprabhāvasyabhāṣyādiklātādīnmuktvāvarjayitvātenaitaduktabhavatigrīṣmādaparasminnapikālesvapnaeṣāhitaevayānamaśvādikṣatakhaḍgādichinnaabhihatolaguḍādināsvapnocitāś"
+    },
+    {
+     "len": 676,
+     "verse": "Sū.1.24",
+     "same_verse": true,
+     "text": "kālodvividhakṣaṇādilakṣaṇovyādhyavasthālakṣaṇaścabheṣajasyauṣadhasyayogakarotitadarthasapādanasāmarthyakarotītyarthabheṣajasyayogobheṣajayogastakarotikṣaṇādiprasidhaādigrahaṇāllavatruṭimuhūrtayāmāhorātrapakṣamāsatvayanasavatsarāṇāparigrahakṣaṇādikālasyodāharaṇayathāpūrvāhṇevamanadeyamadhyāhnetuvirec"
+    },
+    {
+     "len": 548,
+     "verse": "Sū.1.31",
+     "same_verse": true,
+     "text": "edomajādāvanūpadeśeśītartauāturovātaprakṛtistasyakupitapitasukhasādhyamitiatulyadūṣyoyathānaśleṣmaṇāśītenaraktamuṣṇadūṣitamatulyadeśevyādhiryathāanūpadeśepitasabhūtamatulyarturyathāśaradikaphodbhavaatulyaprakṛtiryathāpitaprakṛteśleṣmodbhavovyādhinavatulyadūṣyadeśartuprakṛtitvādasaukṛchrasādhyoyathāv"
+    },
+    {
+     "len": 542,
+     "verse": "Sū.1.35",
+     "same_verse": true,
+     "text": "evavidhamārtamāturamupakrayamapityajetpariharetbhiṣakabhūpairājabhirdviṣṭavaidyārājānaścayadviṣatitathāteṣādviṣaśatrubhiṣagbhūpāyodveṣṭitamapityajetdviṣaśatrucātmanahīnopakaraṇamitiupakaraṇavikalahīnacikitsāgavyagrakāryabahulamayakāryāpekṣiṇakāryātarāsaktacetasamavidheyabhiṣajatadājñāyonakarotitamap"
+    },
+    {
+     "len": 540,
+     "verse": "Sū.6.79",
+     "same_verse": true,
+     "text": "amunināḍapyuktapaṭolapatrapitadhavallīcāsyakaphāpahāphalatridoṣaśamanamūlacāsyavirecanamitibṛhatīdvayasthūlabṛhatīmahoṭikākhyākṣudrabṛhatīkaṭakārikākhyātadetadubhayapitakaramabhidīpanaśakrudādīnābhedanavātaghnamvṛṣachardikāsauhatiraktapitacātyarthajayatikāravelamīṣatrasekaṭukamagnidīptikaramatilleṣm"
+    },
+    {
+     "len": 540,
+     "verse": "Sū.6.143",
+     "same_verse": true,
+     "text": "vijñeyamayenacavijātīyenadhāyenasayutakedāragatajīrṇatayātipurāṇatvenahīnavīryanaṣṭaśaktievavidhadhāyatyajetathāśākānityajetkīdṛśarūkṣasidhanisvehasidhamityarthaathavārūkṣeṇakājikādināsidharūkṣasidhamakomalajaṭaramasajātarasamaparipūrṇarasasvarūpamityarthatadvachuṣkatathaivaśuṣkaśākamapyasajātarasat"
+    },
+    {
+     "len": 527,
+     "verse": "Sū.6.83",
+     "same_verse": true,
+     "text": "īrakākhyaśītavīryorūkṣasvādupākarasolaghumadādināśanaścamujātavātapitahṛtsnigdhādiguṇayutamatiśukrakṛcapālakyāgurvītathāsarāśakradādibhajanītuśabdapichilaśleṣmalahimādīnāsagrahoktānāsamucayārthatathācoktasagrahepipālakyāpichilāgurvīśleṣmalābhedinīhimāitimṛṇālādirūkṣasagrahaṇaśītavīryagurucamṛṇāladvi"
+    },
+    {
+     "len": 508,
+     "verse": "Sū.1.14",
+     "same_verse": true,
+     "text": "pārthivatathāsalilātmakapayatathātmakamevaśleṣmāṇamabhivardhayatitadvatkṣīraghṛtaśukratathājīvatīkākolyādayasomātmānodravyaviśeṣāsauyadhātvaikakaraṇānisnehabalapustvaujāsimarīcapacakolabhallātakādayobudhimedhāgyādīsavardhayatiguṇataścocamocakharjurāṇipārthivānidravyatonirdiṣṭāyapiśleṣmāṇamudakātmaka"
+    },
+    {
+     "len": 497,
+     "verse": "Sū.1.31",
+     "same_verse": true,
+     "text": "pūrṇesatigraheṣvanuguṇeṣvitigrahāsūryādayateṣvanuguṇeṣvanukūlarāśisthiteṣuśobhanasthānagateṣusatsuekadoṣamārgaitidoṣaścamārgaścadoṣamārgamekadoṣamārgayasyasatathoktadoṣovātādimārgastrividhaśākhādirvakṣyamāṇobāhyābhyataramadhyabhedenatenaikenavātādīnāmayatamenadoṣeṇayojātonadvābhyātribhirvātathātenai"
+    },
+    {
+     "len": 468,
+     "verse": "Sū.6.157",
+     "same_verse": true,
+     "text": "avanakaṭutiktatathākaphakaṣāyamadhuratvācahetipitaharītakotayāharītakyātulyavartataititṛtīyātādvatiharītakīsamānaguṇamāmalakamityarthaviśeṣatvasyāhaabhayoṣṇedaśītaśītavīryatathālamalarasapitakacetikṛṣṇātreyastvāmalakatridoṣadhnacākhyatathāalabhāvājayedvātapitamādhuryaśaityatakapharūkṣakaṣāyatvādevam"
+    },
+    {
+     "len": 450,
+     "verse": "Sū.1.31",
+     "same_verse": true,
+     "text": "alpānihetvagrarūparūpāṇiyasyasatathāvidhaheturnidānamagrarūpapūrvarūparūpalakṣaṇametāyalpāniyasyaanupadravaitinavidyateupadravoyasyautpannasyavyādheranatarajāyateyoyovyādhinatalakṣaṇabhūtopradhānonayathāsvalakṣaṇastadupakramanirodhakasaupadravatathācaāgamavyādherupariyovyādhirbhavatyutarakālajaupakr"
+    },
+    {
+     "len": 434,
+     "verse": "Sū.7.48",
+     "same_verse": true,
+     "text": "apathyamahitamannapānavāyallaghanaplavanajāgaraṇasvapnādikavāceṣṭitamahitamabhyastatatpādenacaturthāśenatyajedahitaphalatvātadhiśarīrocitamadhyatvādudakedoṣāyasapadyatenaguṇāyayaditutadapathyamabhyastatathāsātmībhūtayasminnaturthāśenāpityajyamāneśarīrocitamadhyapathyatvādudvādhāśakyatevahnimādyādvāt"
+    },
+    {
+     "len": 421,
+     "verse": "Sū.7.64",
+     "same_verse": true,
+     "text": "nidrānāśādagamardādayovātothāścarogāsyuyataścasayaksevitāyānidrāyāasayaksevitāyāścaanataroktāguṇādoṣāatosmādhetokālānatikrameṇasātyatoyāmadvayatrayavāniśinidrābhajetasātyājāgarādardhenasvapnaiṣyatekitarhiyoyāvatakālamucitasvapititasmātkālādardhenaprātasvapyātabhuktavānabhuktesatiasātyagrahaṇenaitady"
+    },
+    {
+     "len": 412,
+     "verse": "Sū.1.15",
+     "same_verse": true,
+     "text": "rasādravyapacabhūtātmakamāśritāstetuyathāpūrvabalāvahābalaprāpakābalamāvahatiprāpayatītiyāvatasmātsarvebhyorasebhyomadhurorasaprakarṣeṇadehinābalakarakaṣāyastusarvebhyojaghayabalāpahatatrasvādurmadhuroghṛtaguḍādialolikāmātullagādilavaṇasaidhavāditiktonibādiūṣaṇakaṭukomarīcādikaṣāyoharītakyādisvādurm"
+    },
+    {
+     "len": 409,
+     "verse": "Sū.1.32",
+     "same_verse": true,
+     "text": "yatebāhulyenaviparyayesādhyalakṣaṇaviparītatvesatyāyuṣojīvitasyaśeṣatvādakṣīṇatvānmārayitumasamarthapathyairāhāravihārairyāpyoyāpanīyonāsaupratyākhyeyaetāvānevāsyapratyākhyeyādvayāveviśeṣoyadāyuśeṣatvayāpyasyavyādherāyuśeṣamātravarjayitvātadayatsarvasamānaprāyeṇāsyacapratyākhyeyasyacavyādhekasyavipa"
+    },
+    {
+     "len": 407,
+     "verse": "Sū.7.26",
+     "same_verse": true,
+     "text": "kubhīkośātakīphalairmadhuyuktairvamanatasyasnehayitvāvirecanapakāśayagatevamitasyaivanīlinīphalayuktenaghṛtenavirecanamevaviṣabhuktāyapuseūrdhvamadhaścaśudhāyakālesūkṣmamatirukṣaṇatāracūrṇasamākṣikadadyātkibhūtatathṛdviśodhanahṛdayaśodhayedityarthaviṣabhuktāyetyāhitāgyāditvātparonipātakālaityupalakṣ"
+    },
+    {
+     "len": 361,
+     "verse": "Sū.7.18",
+     "same_verse": true,
+     "text": "dṛṣṭvaitaditisarvatrayojanīyakraucasyasyānmadodayomadotpatikapotaparakṣacakravākāstyajatyasūprāṇāvijahaticāmaraṇadukhābhyāhatāudvijatetyarthamārjāvānarastuśakṛtpurīṣamucatiupalakṣaṇacepṛṣṭhatomukhoroditicatathāhṛṣyenmayūrastadṛtaditisaviṣānnaparāmarśadṛṣṭvaityucartamānepunardṛṣṭvaitivacanasarvatrama"
+    },
+    {
+     "len": 348,
+     "verse": "Sū.1.48",
+     "same_verse": true,
+     "text": "bālopacaraṇīyabālāmayapratiṣedhabālagrahapratiṣedhabhūtavijñānīyabhūtapratiṣedhaunmādapratiṣedhaapasmārapratiṣedhavartmarogavijñānīyavartmarogapratiṣedhasadhisitāsitarogavijñānīyasadhisitāsitarogapratiṣedhadṛṣṭirogavijñānīyatimirapratiṣedhaliganāśapratiṣedhasarvākṣirogavijñānīyasarvākṣirogapratiṣedh"
+    },
+    {
+     "len": 342,
+     "verse": "Sū.1.18",
+     "same_verse": true,
+     "text": "gurvādayodaśaguṇāsaviparyayāviśatirjñeyāeṣākramātviparītālaghutīkṣṇoṣṇarūkṣakharadravakaṭhinasarasthūlapichilāgurustadviparyayolaghumadastadviparyayastīkṣṇahimastadviparyayauṣṇastadviparyayorūkṣaślakṣaṇastadviparyayakharasādrastadviparyayodravamṛdustadviparyayakaṭhinasthirastadviparyayasarasūkṣmasta"
+    },
+    {
+     "len": 334,
+     "verse": "Sū.30.51",
+     "same_verse": true,
+     "text": "tarapitavidradhivatkriyākāryetiśeṣaatidagdhedrutaśīghramevasarvabahirataścabheṣajapitavisarpaivakuryātsnehadagdhetitarārūkṣayojayetbhṛśatararahaṇācabāhulyenarūkṣadehadeśādisātyavaśātsnigdhamapiyathāvasthayathāvadyojayetvaktavyayadvastutasyasarvasyoktatvādidasthānasamāpyateniṣpādyatekibhūtasthānaraha"
+    },
+    {
+     "len": 327,
+     "verse": "Sū.1.26",
+     "same_verse": true,
+     "text": "ātmādivijñānacatatathāvidhatatradhīrvudhivāhyābhyātmikānābhāvānāhitāhitaparichedavibhāgakāriṇīdhairyadhṛtiścetasasthiratvamacāpalayenapratiṣidheṣunapravartateahiteṣucanasīdatiātmavijñānayogābhyāsasamādhināparamātmasvarūpavijñānamādigrahaṇātsmṛtideśakālādīnāparigrahamanodoṣasamuthakāmādijarogārthapar"
+    },
+    {
+     "len": 326,
+     "verse": "Sū.6.125",
+     "same_verse": true,
+     "text": "nābhiṣukādīnāgrahaṇapriyālajātapriyālajaphalamanuṣṇavīryaturviśeṣeviśeṣastuśītavīryasvamevaśeṣabṛhaṇādisarvasamānapriyālamajāsthyabhyataramadhurādiguṇayuktabadaramajāguṇaistadvatpriyālamajāvatṛtṛḍādijicatannātarecoktabaibhītakomadakarakolānāpitanāśanatathātālakharjūrādīnāmastakamajānasvādupākāvṛṣyāś"
+    }
+   ]
+  },
+  {
+   "A": "Hemādri Sū",
+   "B": "Candranandana Sū",
+   "letters_A": 421710,
+   "pct_mula": 0.01,
+   "pct_source": 0.62,
+   "pct_comm": 1.18,
+   "pct_mula_same_verse": 100.0,
+   "pct_source_same_verse": 75.1,
+   "pct_comm_same_verse": 97.7,
+   "runs_comm": 51,
+   "runs_comm_ge100": 11,
+   "examples": [
+    {
+     "len": 587,
+     "verse": "Sū.6.158",
+     "same_verse": true,
+     "text": "ṣavibhītakapākekaṭukaśītavīryakeśebhyohitatatheṣatadguṇatābhyāharītakīdhātrībhyāsamānāguṇāyasyatatadguṇakicidakṣamnanuharītakyādīnāsthūlasūkṣmādibhedenāniyatasvarūpatvātkathamivopayogakriyatāmitikecitābrūmaheakṣatāvadatrakarṣapramāṇagrāhyatathācadhavatarirākhyatavibhītakakarṣaphalaityādiavarthāhīyas"
+    },
+    {
+     "len": 517,
+     "verse": "Sū.1.17",
+     "same_verse": true,
+     "text": "asyasvarūpātaraprādurbhāvasatridhaivarasaṣaṭtvepinaṣoḍhātenakicitsvādupākakicidalavipākakicitkaṭuvipākadravyatatramadhuralavaṇayormadhurovipākaalasyālatiktakaṭukaṣāyāṇākaṭukasacakāryānumeyatathācavakṣyatijāṭhareṇāgnināyogādyadudetirasātararasānāpariṇāmātesavipākaitismṛtaataevasopasargapākaśabdaupāta"
+    },
+    {
+     "len": 269,
+     "verse": "Sū.6.158",
+     "same_verse": true,
+     "text": "ititadevadvikarṣapramāṇatvaharītakyāsthitadhātrīphalasyāpiyuktyāniyatapramāṇatvamevatathācoktatatrātareabhayaikāpradātavyādvāvetuvibhītakaudhātrīphalānicatvāritriphaleyaprakīrtitetitadevamāmalakānāmardhakarṣapramāṇatvamavatiṣṭhatetasmānniyatapramāṇatvatriphalāyāsthitam"
+    },
+    {
+     "len": 207,
+     "verse": "Sū.1.16",
+     "same_verse": true,
+     "text": "akaṣāyayogātadviparītaguṇakaphayadvātādīdoṣārasādīdhātūnmūtrādīnmalāścakopayatitatkopanayathāyavakapāṭalamāṣamatsyāmamūlakasarpapamaḍakadadhikilāṭavirudhamatsyapayaprabhṛtidoṣādīnāmalaparyatānāsvapramāṇasthi"
+    },
+    {
+     "len": 202,
+     "verse": "Sū.2.1",
+     "same_verse": true,
+     "text": "svasthonīrogakalpasaāyuṣoyathopacaritasyajīvitasyarakṣārthabrāhmemuhūrteutiṣṭhedabhyuthānakuryātmuhūrtonāḍikādvayabrahmajñānatadarthamadhyayanādyapibrahmatasyayogyomuhūrtobrāhmapaścimayāmasyanāḍikādvaya"
+    },
+    {
+     "len": 178,
+     "verse": "Sū.6.171",
+     "same_verse": true,
+     "text": "edanohimalatākastūrikātadvanmukhaśopaharāparakapāyamadhuraśītapadmapitakaphāstajitadvadvakulapunnāgakumudotpalapāṭalasacapakatatoyūnaguṇaikoraṭakiśukamālatīmalikāpuṣpatiktajayati"
+    },
+    {
+     "len": 159,
+     "verse": "Sū.13.15",
+     "same_verse": true,
+     "text": "stayorapiyasmādāmāśayotkleśādbhūyiṣṭhatatsamudbhavakrameṇādyenatatrāpipravṛdhāsvāśayesthitāsvāśayeṣupraduṣṭānāsthitaivasnāśukāritāvijñāyakarmabhisvaisvairdoṣod"
+    },
+    {
+     "len": 146,
+     "verse": "Sū.6.107",
+     "same_verse": true,
+     "text": "edhāyatubahaśaileyavānīśṛgaverakāparṇāśogṛjanojājīgaḍīrajalapipalīphaṇijārjakajabīrakharāśvākālamālikādīpyakakṣavakodvīpīvastagadhādibadhavidhaiti"
+    },
+    {
+     "len": 131,
+     "verse": "Sū.6.140",
+     "same_verse": true,
+     "text": "icaigudatiktamadhurasnigdhogakaphavātajitsuśrutenoktasugadhimadhurasnigdhalavalīphalamucyatevṛkṣālālpātaraguṇakośāraphalamucyateiti"
+    },
+    {
+     "len": 120,
+     "verse": "Sū.6.140",
+     "same_verse": true,
+     "text": "vātalakaphapitanavidyātkarṣaṭakīphalamadhurāyatipākānivātapitaharāṇicaaśvathodubarapraśnayagrodhānāphalānituprācīnāmalak"
+    },
+    {
+     "len": 107,
+     "verse": "Sū.1.16",
+     "same_verse": true,
+     "text": "ryādhyāyesevyatvenoktatathāmātrāśitīyedhyāyeraktaśāliṣaṣṭikayavagodhūmajāgalamāsajīvatīśākadivyodakakṣīrādi"
+    },
+    {
+     "len": 99,
+     "verse": "Sū.1.1",
+     "same_verse": true,
+     "text": "idamidānīpṛchayatetatrakārayadasmitatrekiciducyatesmabhavadbhistatsvabudhiparikalpitamutanetyāhaiti"
+    },
+    {
+     "len": 98,
+     "verse": "Sū.6.140",
+     "same_verse": true,
+     "text": "phalānāsarveṣāmadhyelakucamapradhānatridoṣakaracarakamunistvasyapitaśleṣmakṛtvamevānujannetatpāṭhe"
+    },
+    {
+     "len": 96,
+     "verse": "Sū.6.171",
+     "same_verse": true,
+     "text": "odhanaropaṇagurusvāduhimavṛṣyacakṣuṣyasvaravarṇakṛtkaṭutikteviṣekuṣṭhamehapitakaphāpahepralepāja"
+    },
+    {
+     "len": 91,
+     "verse": "Sū.3.2",
+     "same_verse": true,
+     "text": "tatramāghaphālgunauśiśiracaitravaiśākhauvasatajyeṣṭhāṣāḍhauprīṣmaśrāvaṇabhādrapadauvarṣāāśv"
+    },
+    {
+     "len": 83,
+     "verse": "Sū.18.11",
+     "same_verse": true,
+     "text": "oparodhakarīrujajanayetlaghitādayobheṣajaveganasaherarājayakṣmārtasyakṣīṇadhātutayā"
+    },
+    {
+     "len": 82,
+     "verse": "Sū.1.17",
+     "same_verse": true,
+     "text": "rasānāmanekāvasthaprāṅmadhuronatarasaevapacyamānolastatovipacyamānasaevakaṭuvipāka"
+    },
+    {
+     "len": 82,
+     "verse": "Sū.6.127",
+     "same_verse": true,
+     "text": "kaphityānisadaivāmakaphityaguṇānivedyānipakvakaphiguṇakathanenacatathāvidhānimādhu"
+    },
+    {
+     "len": 76,
+     "verse": "Sū.1.26",
+     "same_verse": true,
+     "text": "evatāvadanenasakalacikitsitamuktatacapādacatuṣṭayayuktakāryakaratadarthamāha"
+    },
+    {
+     "len": 71,
+     "verse": "Sū.3.58",
+     "same_verse": false,
+     "text": "diśojvalatibhūmiścamārutonaiktosukhapavanātapasasvedairjatavojvaritāiva"
+    },
+    {
+     "len": 69,
+     "verse": "Sū.15.1",
+     "same_verse": true,
+     "text": "vatsakamūrvāmadhurasādevadālījīmūtakakṛmighnaviḍagavidulovetasadahana"
+    },
+    {
+     "len": 68,
+     "verse": "Sū.6.171",
+     "same_verse": true,
+     "text": "ṣṇaāgneyaścaivamārutaalovidāhīnairṛtyovāyavyastiktaucyateātapobhrama"
+    },
+    {
+     "len": 63,
+     "verse": "Sū.18.34",
+     "same_verse": true,
+     "text": "kamastuguḍakṛśarāsarpirnavamaśoṣṇodakapīludrākṣāpūgaphalādibhir"
+    },
+    {
+     "len": 63,
+     "verse": "Sū.19.1",
+     "same_verse": true,
+     "text": "āsthāpanamityucyateśarīrarohaṇādoṣanirharaṇādacityaprabhāvatayā"
+    },
+    {
+     "len": 63,
+     "verse": "Sū.19.6",
+     "same_verse": true,
+     "text": "nāvāyurnirūhamūrdhvanayetarśasvāvṛtamārgatvādanāgachavastiprāṇā"
+    }
+   ]
+  },
+  {
+   "A": "Candranandana Sū",
+   "B": "Hemādri Sū",
+   "letters_A": 437923,
+   "pct_mula": 0.01,
+   "pct_source": 0.55,
+   "pct_comm": 1.2,
+   "pct_mula_same_verse": 100.0,
+   "pct_source_same_verse": 71.1,
+   "pct_comm_same_verse": 96.7,
+   "runs_comm": 54,
+   "runs_comm_ge100": 16,
+   "examples": [
+    {
+     "len": 586,
+     "verse": "Sū.6.158",
+     "same_verse": true,
+     "text": "ṣavibhītakapākekaṭukaśītavīryakeśebhyohitatatheṣatadguṇatābhyāharītakīdhātrībhyāsamānāguṇāyasyatatadguṇakicidakṣamnanuharītakyādīnāsthūlasūkṣmādibhedenāniyatasvarūpatvātkathamivopayogakriyatāmitikecitābrūmaheakṣatāvadatrakarṣapramāṇagrāhyatathācadhavatarirākhyatvibhītakakarṣaphalaityādiavarthāhīyasa"
+    },
+    {
+     "len": 520,
+     "verse": "Sū.1.17",
+     "same_verse": true,
+     "text": "asyasvarūpātaraprādurbhāvasatridhaivarasaṣaṭkepinaṣoḍhātenakicitsvāduvipākakicidalavipākakicitkaṭukavipākadravyatatramadhuralavaṇayormadhuravipākaalasyālatiktakaṭukaṣāyāṇākaṭukasacakāryānumeyatathācavakṣyatijāṭhareṇāgnināyogādyadudetirasātararasānāpariṇāmātesavipākaitismṛtaataevasopasargapākaśabdaup"
+    },
+    {
+     "len": 273,
+     "verse": "Sū.6.158",
+     "same_verse": true,
+     "text": "ititadevadvikarṣapramāṇatvaharītakyāsthitadhātrīphalasyāpiyuktyāniyatapramāṇatvamatratathācoktatatrātareabhayaikāpradātavyādvāvetutuvibhītakaudhātrīphalānicatvāritriphaleyaprakīrtitāititadevamāmalakānāmardhakarṣapramāṇatvamavatiṣṭhatetasmānniyatapramāṇatvatriphalāyāsthitam"
+    },
+    {
+     "len": 207,
+     "verse": "Sū.1.16",
+     "same_verse": true,
+     "text": "akaṣāyayogātadviparītaguṇakaphayadvātādīdoṣārasādīdhātūnmūtrādīnmalāścakopayatitatkopanayathāyavakapāṭalamāṣamatsyāmamūlakasarṣapamaḍakadadhikilāṭavirudhamatsyapayaprabhṛtidoṣādīnāmalaparyatānāsvapramāṇasthi"
+    },
+    {
+     "len": 202,
+     "verse": "Sū.2.1",
+     "same_verse": true,
+     "text": "svasthonīrogakalpasaāyuṣoyathopacaritasyajīvitasyarakṣārthabrāhmemuhūrteutiṣṭhedabhyuthānakuryātmuhūrtonāḍikādvayabrahmajñānatadarthamadhyayanādyapibrahmatasyayogyomuhūrtobrāhmapaścimayāmasyanāḍikādvaya"
+    },
+    {
+     "len": 178,
+     "verse": "Sū.6.171",
+     "same_verse": true,
+     "text": "edanohimalatākastūrikātadvanmukhaśoṣaharāparakapāyamadhuraśītapadmapitakaphāsrajitadvadvakulapunnāgakumudotpalapāṭalasacapakatatoyūnaguṇaikoraṭakiśukamālatīmalikāpuṣpatiktajayati"
+    },
+    {
+     "len": 145,
+     "verse": "Sū.6.107",
+     "same_verse": true,
+     "text": "edhāyatubahaśaileyavānīśṛgaverakāparṇāśogṛjanojājīgaḍīrajalapipalīphaṇijārjakajabīrakharāśvākālamālikādīpyakakṣavakṛdīpivastagadhādibadhavidhaiti"
+    },
+    {
+     "len": 131,
+     "verse": "Sū.6.140",
+     "same_verse": true,
+     "text": "icaigudatiktamadhurasnigdhogakaphavātajitsuśrutenoktasugadhimadhurasnigdhalavalīphalamucyatevṛkṣālālpātaraguṇakośāraphalamucyateiti"
+    },
+    {
+     "len": 121,
+     "verse": "Sū.19.6",
+     "same_verse": true,
+     "text": "nāvāyurnirūhamūrdhvanayetarśasvāvṛtamārgatvādanāgachavastiprāṇānnihityātbadhodarādyādhmātānābhṛśataramādhmānānmṛtyualasak"
+    },
+    {
+     "len": 120,
+     "verse": "Sū.6.140",
+     "same_verse": true,
+     "text": "vātalakaphapitanavidyātkarṣaṭakīphalamadhurāyatipākānivātapitaharāṇicaaśvathodubarapraśnayagrodhānāphalānituprācīnāmalak"
+    },
+    {
+     "len": 113,
+     "verse": "Sū.13.15",
+     "same_verse": true,
+     "text": "stayorapiyasmādāmāśayotkleśābhūyiṣṭhatatsamudbhavakrameṇāyenatatrāpipravṛdhāsvāśayesthitāsvāśayeṣupraduṣṭānāsthit"
+    },
+    {
+     "len": 113,
+     "verse": "Sū.17.4",
+     "same_verse": true,
+     "text": "akākolyādisavātaghnasarvāladravasayutasānūpamāsasusnigdhasarvasnehasamavitasukhoṣṇaspaṣṭalavaṇasālvaṇaparikīrtita"
+    },
+    {
+     "len": 111,
+     "verse": "Sū.6.171",
+     "same_verse": true,
+     "text": "medisamohakṛtpūrṇakapāyasvādurocanajātipatrīkaṭuphalakakolakalavagakalaghunṛṣṇāpahahṛdyavaktradaurgadhyanāśanas"
+    },
+    {
+     "len": 107,
+     "verse": "Sū.1.16",
+     "same_verse": true,
+     "text": "ryādhyāyesevyatvenoktatathāmātrāśitīyedhyāyeraktaśāliṣaṣṭikayavagodhūmajāgalamāsajīvatīśākadivyodakakṣīrādi"
+    },
+    {
+     "len": 104,
+     "verse": "Sū.1.32",
+     "same_verse": true,
+     "text": "sagrahedatvālpasukhamalpenahetunāsaprajāyateyātināśeṣatārogakarmajoniyatāyuṣaprapatannivaviṣkamairdhārya"
+    },
+    {
+     "len": 100,
+     "verse": "Sū.6.140",
+     "same_verse": true,
+     "text": "phalānāsarveṣāmadhyelakucamapradhānatridoṣakaracacarakamunistvasyapitaśleṣmakṛtvamevānujannetatpāṭhe"
+    },
+    {
+     "len": 96,
+     "verse": "Sū.1.1",
+     "same_verse": true,
+     "text": "idamidānīpṛchayatetatrakārayadasmitatrekiciducyatebhavadbhistatsvabudhiparikalpitamutanetyāhaiti"
+    },
+    {
+     "len": 91,
+     "verse": "Sū.3.2",
+     "same_verse": true,
+     "text": "tatramāghaphālgunauśiśiracaitravaiśākhauvasatajyeṣṭhāṣāḍhauprīṣmaśrāvaṇabhādrapadauvarṣāāśv"
+    },
+    {
+     "len": 85,
+     "verse": "Sū.6.127",
+     "same_verse": true,
+     "text": "kaphityānisadaivāmakaphityaguṇānivedyānipakvakaphityaguṇakathanenacatathāvidhānimādhu"
+    },
+    {
+     "len": 83,
+     "verse": "Sū.18.11",
+     "same_verse": true,
+     "text": "oparodhakarīrujajanayetlaghitādayobheṣajaveganasaherarājayakṣmārtasyakṣīṇadhātutayā"
+    },
+    {
+     "len": 81,
+     "verse": "Sū.1.17",
+     "same_verse": true,
+     "text": "rasānāmanekāvasthaprāṅmadhuronatarasaevapacyamānolarūpovipacyamānasaevakaṭuvipāka"
+    },
+    {
+     "len": 76,
+     "verse": "Sū.1.27",
+     "same_verse": true,
+     "text": "evatāvadanenasakalacikitsitamuktatacapādacatuṣṭayayuktakāryakaratadarthamāha"
+    },
+    {
+     "len": 73,
+     "verse": "Sū.3.27",
+     "same_verse": false,
+     "text": "diśojvalatibhūmiścamārutonaikaitomukhapavanātapasasvedairjatavojvaritāiva"
+    },
+    {
+     "len": 69,
+     "verse": "Sū.15.1",
+     "same_verse": true,
+     "text": "vatsakamūrvāmadhurasādevadālījīmūtakakṛmighnaviḍagavidulovetasadahana"
+    },
+    {
+     "len": 68,
+     "verse": "Sū.6.171",
+     "same_verse": true,
+     "text": "ṣṇaāgneyaścaivamārutaalovidāhīnairṛtyovāyavyastiktaucyateātapobhrama"
+    }
+   ]
+  },
+  {
+   "A": "Hemādri Sū",
+   "B": "Aruṇadatta Sū",
+   "letters_A": 421710,
+   "pct_mula": 0.05,
+   "pct_source": 0.58,
+   "pct_comm": 0.87,
+   "pct_mula_same_verse": 42.0,
+   "pct_source_same_verse": 69.2,
+   "pct_comm_same_verse": 92.7,
+   "runs_comm": 49,
+   "runs_comm_ge100": 12,
+   "examples": [
+    {
+     "len": 133,
+     "verse": "Sū.1.33",
+     "same_verse": true,
+     "text": "āyuśeṣarūpādatyataviparyayesthitasarvakriyāpathātikrātomajāśukrādigamīradhātugatomarmasadhisamāśritasonupakramaevācikitsyasādhayituma"
+    },
+    {
+     "len": 133,
+     "verse": "Sū.6.171",
+     "same_verse": true,
+     "text": "āyalekhanalaghukaṭupākarasaśītaropaṇakaphapitajitkāsyakapāyānurasaviśadalekhanasaradṛṣṭiprasādanarūkṣatiktapitakaphāpahasatiktalavaṇa"
+    },
+    {
+     "len": 132,
+     "verse": "Sū.5.62",
+     "same_verse": true,
+     "text": "dbhaveviśeṣātkṛmikuṣṭhaghnetathordhvādhovirecaneakṣātimuktakākṣoṭanālikeramadhūkajatrapumervārukūṣmāḍaśleṣmātakapiyālajavātapitahara"
+    },
+    {
+     "len": 118,
+     "verse": "Sū.5.83",
+     "same_verse": true,
+     "text": "rāsamakapāyatiktameteṣāhibhyaśvāsaharaśakratpitatiktakumihararocanākaphavātajitiktapāmāharamūtramānuṣatuviṣāpahamitiit"
+    },
+    {
+     "len": 117,
+     "verse": "Sū.1.33",
+     "same_verse": true,
+     "text": "nāśanaidriyoparodhīrogonupakramayaśīghramidriyavivātakṛtevapurāparīkṣyavyādhicikitsāmārametaayathāvaśyasvārthādihānim"
+    },
+    {
+     "len": 111,
+     "verse": "Sū.1.33",
+     "same_verse": true,
+     "text": "kṛdapiautsukyacamohaścāratiścatākarotītyautsukyamohāratikṛtautsukyaviṣayotkaṭhāmohovaicityacitanāśojñānamaratir"
+    },
+    {
+     "len": 110,
+     "verse": "Sū.5.62",
+     "same_verse": true,
+     "text": "tuvarāruṣkarothacatīkṣṇakaṭulapitakṛtarśakuṣṭhakṛmiśleṣmaśukramedonilāpahakarajābajetiktenātyuṣṇetatranirdiśet"
+    },
+    {
+     "len": 109,
+     "verse": "Sū.6.43",
+     "same_verse": true,
+     "text": "ekālapuchakacāruṣkavarapotaśaśoraṇāśvadaṣṭrārāmaśarabhakohakārakaśavarākarālakṛtamālaucapṛṣataścamṛgāsmṛtāiti"
+    },
+    {
+     "len": 107,
+     "verse": "Sū.29.28",
+     "same_verse": true,
+     "text": "vātaleṣmodbhavāstatradvistriyāveṣṭayedbraṇāsakṛdevaparikṣipyapitaraktābhivātajāvastrakṣatarujāyātupratatāyā"
+    },
+    {
+     "len": 101,
+     "verse": "Sū.6.171",
+     "same_verse": true,
+     "text": "ivātanutlekhanapitalakicitrapusaticatadguṇacakṣuṣyakṛṣṇalohacakapāyasvādutiktakalekhanavātalaśītakṛmi"
+    },
+    {
+     "len": 100,
+     "verse": "Sū.16.24",
+     "same_verse": true,
+     "text": "śayanesthitajaraṇātapratīkṣetatṛṣyatuṣṇātpavāripaśirorubhramaniṣṭhīvamūrchādāhārucikramaijānīyādeṣaj"
+    },
+    {
+     "len": 100,
+     "verse": "Sū.29.40",
+     "same_verse": true,
+     "text": "māṣakalāyakulathaniṣpāvaśivīśītābumadyeśukṣīrapiṣṭatilavikṛtiśuṣkaśākapiśitaharitakālalavaṇakaṭukakṣ"
+    },
+    {
+     "len": 96,
+     "verse": "Sū.1.33",
+     "same_verse": true,
+     "text": "vaidyatathācagrathavyādhipurāparīkṣetacārametatatakriyāsvārthavidyāyaśohānimayathādhruvamāpnuyāt"
+    },
+    {
+     "len": 96,
+     "verse": "Sū.5.62",
+     "same_verse": true,
+     "text": "datīmūlakarakṣoghnakarajāriṣṭaśigrujasuvarcalegudīpīluśakhinīnīpasabhavasaralāgurudevāhvaśiśapās"
+    },
+    {
+     "len": 86,
+     "verse": "Sū.17.11",
+     "same_verse": true,
+     "text": "apīḍāsuādiprahaṇenahastapādapīḍāsukuḍaprahaṇamupalakṣaṇārthatenakūpakuṭīsvedaucavedaus"
+    },
+    {
+     "len": 85,
+     "verse": "Sū.5.83",
+     "same_verse": true,
+     "text": "aharachāgapūraṇātkarṇaśūlajitdadyātkṣayekimapicagajavājisamudbhavahatyunmādamapasmāra"
+    },
+    {
+     "len": 78,
+     "verse": "Sū.8.20",
+     "same_verse": false,
+     "text": "naduṣyatiavidagdheṣvivapayasvapnasamiśritapayarātrautuhṛdayelānesavṛteṣvayaneṣ"
+    },
+    {
+     "len": 76,
+     "verse": "Sū.6.171",
+     "same_verse": true,
+     "text": "atatasauvīrakājanakaphanatiktakaṭukachedisoṣṇarasājanasarvadoṣapraśamanakāsa"
+    },
+    {
+     "len": 76,
+     "verse": "Sū.6.171",
+     "same_verse": true,
+     "text": "nāgakumudotpalapāṭalasacapakatatoyūnaguṇaikoraṭakiśukamālatīmalikāpuṣpatikta"
+    },
+    {
+     "len": 75,
+     "verse": "Sū.1.33",
+     "same_verse": true,
+     "text": "sthitisthānāsanādiṣvanirvṛtiścetasatāvatoyakarotisonupakramatathādṛṣṭariṣṭo"
+    },
+    {
+     "len": 74,
+     "verse": "Sū.20.13",
+     "same_verse": true,
+     "text": "bhirevacaśṛtahavirvātaharasidhaścasnehaśirovastaukarṇapūraṇecayojyasarvaca"
+    },
+    {
+     "len": 71,
+     "verse": "Sū.29.27",
+     "same_verse": true,
+     "text": "nātibhṛṣṭayavasaktubhirghṛtāktairbhojanātebhasādakṣiṇāgulibhisumṛditair"
+    },
+    {
+     "len": 70,
+     "verse": "Sū.6.171",
+     "same_verse": true,
+     "text": "māśramāgnimūrchāścajayedapravātamatoyathāprāgvāyuruṣṇobhiṣyadītvagdoṣā"
+    },
+    {
+     "len": 70,
+     "verse": "Sū.8.46",
+     "same_verse": true,
+     "text": "kaṭulavaṇamalavāpūrvamāhāramāharetāhāromadhurohyagreguruviṣṭayajīryati"
+    },
+    {
+     "len": 70,
+     "verse": "Sū.20.13",
+     "same_verse": true,
+     "text": "pākamayāstabhakaṭharogapratiśyāyārūpikāteṣuyathāsvamāyatanadoṣodrekacā"
+    }
+   ]
+  },
+  {
+   "A": "Aruṇadatta Sū",
+   "B": "Hemādri Sū",
+   "letters_A": 464692,
+   "pct_mula": 0.04,
+   "pct_source": 0.55,
+   "pct_comm": 0.73,
+   "pct_mula_same_verse": 41.8,
+   "pct_source_same_verse": 72.2,
+   "pct_comm_same_verse": 92.6,
+   "runs_comm": 46,
+   "runs_comm_ge100": 9,
+   "examples": [
+    {
+     "len": 133,
+     "verse": "Sū.1.33",
+     "same_verse": true,
+     "text": "āyuśeṣarūpādatyataviparyayesthitasarvakriyāpathātikrātomajāśukrādigamīradhātugatomarmasadhisamāśritasonupakramaevācikitsyasādhayituma"
+    },
+    {
+     "len": 133,
+     "verse": "Sū.6.171",
+     "same_verse": true,
+     "text": "āyalekhanalaghukaṭupākarasaśītaropaṇakaphapitajitkāsyakaṣāyānurasaviśadalekhanasaradṛṣṭiprasādanarūkṣatiktapitakaphāpahasatiktalavaṇa"
+    },
+    {
+     "len": 132,
+     "verse": "Sū.5.61",
+     "same_verse": true,
+     "text": "dbhaveviśeṣātkṛmikuṣṭhaghnetathordhvādhovirecaneakṣātimuktakākṣoṭanālikeramadhūkajatrapumervārukūṣmāḍaśleṣmātakapiyālajavātapitahara"
+    },
+    {
+     "len": 117,
+     "verse": "Sū.1.33",
+     "same_verse": true,
+     "text": "nāśanaidriyoparodhīrogonupakramoyaśīghramidriyavivātakṛtevapurāparīkṣyavyādhicikitsāmārametaayathāvaśyasvārthādihānim"
+    },
+    {
+     "len": 112,
+     "verse": "Sū.5.61",
+     "same_verse": true,
+     "text": "tuvarāruṣkarothacatīkṣṇakaṭulapitakṛtarśakuṣṭhakṛmiśleṣmaśukramedonilāpahakarajanivajetiktenātyuṣṇetatranirdiśet"
+    },
+    {
+     "len": 111,
+     "verse": "Sū.5.83",
+     "same_verse": true,
+     "text": "rāsamakapāyatiktameteṣāhibhyaśvāsaharatpitatiktakumihararocanākaphavātajitnapāmāharamūtramānuṣatuviṣāpahamitiit"
+    },
+    {
+     "len": 109,
+     "verse": "Sū.6.43",
+     "same_verse": true,
+     "text": "ekālapuchakacāruṣkavarapotaśaśoraṇāśvadaṣṭrārāmaśārabhakohakārakaśavarākarālakṛtamālaucapṛṣataścamṛgāsmṛtāiti"
+    },
+    {
+     "len": 100,
+     "verse": "Sū.16.24",
+     "same_verse": true,
+     "text": "śayanesthitajaraṇātapratīkṣetatṛṣyatuṣṇātpavāripaśirorubhramaniṣṭhīvamūrchādāhārucikramaijānīyādeṣaj"
+    },
+    {
+     "len": 100,
+     "verse": "Sū.29.40",
+     "same_verse": true,
+     "text": "māṣakalāyakulathaniṣpāvaśivīśītābumadyeśukṣīrapiṣṭatilavikṛtiśuṣkaśākapiśitaharitakālalavaṇakaṭukakṣ"
+    },
+    {
+     "len": 98,
+     "verse": "Sū.1.33",
+     "same_verse": true,
+     "text": "vaidyatathācagrathavyādhipurāparīkṣyaivamārametatatakriyāsvārthavidyāyaśohānimayathādhruvamāpnuyāt"
+    },
+    {
+     "len": 97,
+     "verse": "Sū.1.32",
+     "same_verse": true,
+     "text": "datvālpasukhamalpenahetunāsaprajāyateyātināśeṣatārogakarmajoniyatāyuṣaprapatannivaviṣkamairdhārya"
+    },
+    {
+     "len": 96,
+     "verse": "Sū.5.61",
+     "same_verse": true,
+     "text": "datīmūlakarakṣoghnakarajāriṣṭaśigrujasuvarcalegudīpīluśakhinīnīpasabhavasaralāgurudevāhvaśiśapās"
+    },
+    {
+     "len": 88,
+     "verse": "Sū.17.11",
+     "same_verse": true,
+     "text": "apīḍāsuādiprahaṇenahastapādapīḍāsuvākuḍaprahaṇamupalakṣaṇārthatenakūpakuṭīsvedaucavedaus"
+    },
+    {
+     "len": 80,
+     "verse": "Sū.19.24",
+     "same_verse": true,
+     "text": "narātraupraṇayedvastidoṣotkreśohirātrijakṣehovīryayutakuryādādhmānagauravajvaram"
+    },
+    {
+     "len": 79,
+     "verse": "Sū.29.28",
+     "same_verse": true,
+     "text": "vātaleṣmodbhavāstatradvistriyāveṣṭayedbraṇāsakṛdevaparikṣipyapitaraktābhivātajā"
+    },
+    {
+     "len": 77,
+     "verse": "Sū.6.171",
+     "same_verse": true,
+     "text": "atatasauvīrakājanakaphannatiktakaṭukachedisoṣṇarasājanasarvadoṣapraśamanakāsa"
+    },
+    {
+     "len": 76,
+     "verse": "Sū.1.33",
+     "same_verse": true,
+     "text": "sthitisthānāsanādiṣvanirvṛtiścetasaetāvatoyakarotisonupakramatathādṛṣṭariṣṭo"
+    },
+    {
+     "len": 76,
+     "verse": "Sū.6.171",
+     "same_verse": true,
+     "text": "nāgakumudotpalapāṭalasacapakatatoyūnaguṇaikoraṭakiśukamālatīmalikāpuṣpatikta"
+    },
+    {
+     "len": 72,
+     "verse": "Sū.6.171",
+     "same_verse": true,
+     "text": "alovidāhīnairṛtyovāyavyastiktaucyateātapotṛṭasvedadāhamūrchāvivarṇatākur"
+    },
+    {
+     "len": 72,
+     "verse": "Sū.29.27",
+     "same_verse": true,
+     "text": "nātibhṛṣṭayavasaktubhirghṛtāktairbhojanātaibhasādakṣiṇāgulibhisumṛditair"
+    },
+    {
+     "len": 70,
+     "verse": "Sū.8.46",
+     "same_verse": true,
+     "text": "kaṭulavaṇamalavāpūrvamāhāramāharetāhāromadhurohyagreguruviṣṭayajīryati"
+    },
+    {
+     "len": 68,
+     "verse": "Sū.8.35",
+     "same_verse": false,
+     "text": "praduṣyatividagdheṣupayasvayatpayastaseṣvivārpitamnaiśetasmādajīrṇen"
+    },
+    {
+     "len": 67,
+     "verse": "Sū.1.33",
+     "same_verse": true,
+     "text": "kṛdapiautsukyacamohaścāratiścatākarotītyautsukyamohāratikṛtautsukya"
+    },
+    {
+     "len": 67,
+     "verse": "Sū.1.33",
+     "same_verse": true,
+     "text": "acihnayasmisadṛṣṭariṣṭatathākṣanāśanaitiakṣāṇīdriyāyucyatecakṣurādī"
+    },
+    {
+     "len": 66,
+     "verse": "Sū.6.171",
+     "same_verse": true,
+     "text": "māśramāgnimūrchāścajayedapravātamatoyathāvāyuruṣṇobhiṣyadītvagdoṣā"
+    }
+   ]
+  },
+  {
+   "A": "Hemādri (Ni/Ci/Ka)",
+   "B": "Aruṇadatta (Ni/Ci/Ka)",
+   "letters_A": 218419,
+   "pct_mula": 0.07,
+   "pct_source": 0.61,
+   "pct_comm": 0.59,
+   "pct_mula_same_verse": 100.0,
+   "pct_source_same_verse": 25.4,
+   "pct_comm_same_verse": 27.4,
+   "runs_comm": 16,
+   "runs_comm_ge100": 4,
+   "examples": [
+    {
+     "len": 223,
+     "verse": "Ni.2.76",
+     "same_verse": true,
+     "text": "ahiṣṇutāpralāpoglānirarucirasthisthetvasthibhedanadoṣapravṛtirurdhvāvaśvāsovikṣepakūjanamatardāhobahiśailyaśvāsohinmācamajagetamasodarśanamarmachedanastabdhamedtāśukrapravṛtirmṛtyuścajāyateśukrasaśrayeutarotaradusādhyāpacāt"
+    },
+    {
+     "len": 138,
+     "verse": "Ka.6.29",
+     "same_verse": false,
+     "text": "taśrīmadbhāgbhaṭaviraciteaṣṭāgahṛdayeutarasthānaśrīmadruṇadataviracitayāsarvāgasudarākhyavyākhyayāsamullasitaprathamodhyāyaśrīgaṇeśāyanama"
+    },
+    {
+     "len": 129,
+     "verse": "Ni.1.23",
+     "same_verse": false,
+     "text": "aniṣṭhāsudaśāhādvāruṇeṣutuṣaḍahedvādaśāhevāmṛtyurbhādrapadāsutuutarāsudvisaptāhātpraśamorevatīṣutucaturātreṣṭarātrevākṣemamityāha"
+    },
+    {
+     "len": 120,
+     "verse": "Ni.1.23",
+     "same_verse": false,
+     "text": "āhethavāgatepūrvāṣāḍhāsunavametatoyāsutumāsataaṣṭābhirathavāmāsenaivabhirvābhavechivajvarastuśravaṇeyātiśātimekādaśāhata"
+    },
+    {
+     "len": 73,
+     "verse": "Ni.1.23",
+     "same_verse": false,
+     "text": "āhātkṛtikāsucatrisaptarātrādaśvavārohiyāmaṣṭarātrataekādaśādvādivasānmṛge"
+    },
+    {
+     "len": 69,
+     "verse": "Ci.1.34",
+     "same_verse": true,
+     "text": "akuryātpeyauṣadhairevarasayūṣādikānapipeyauṣadhairevarasayūṣādikānapi"
+    },
+    {
+     "len": 69,
+     "verse": "Ci.5.27",
+     "same_verse": false,
+     "text": "itiślokārthasagrahadvayenopalabhyatebolasthasasabolasthavirabolavṛkṣa"
+    },
+    {
+     "len": 64,
+     "verse": "Ci.1.177",
+     "same_verse": false,
+     "text": "acikitsitavyākhyāsyāmaitihasāhurātreyādayomaharṣayagadyasūtreath"
+    },
+    {
+     "len": 62,
+     "verse": "Ka.1.34",
+     "same_verse": true,
+     "text": "itairavacūrṇitamālyamāghrāyasukhavametgadhasapatgadhasapatimat"
+    },
+    {
+     "len": 59,
+     "verse": "Ci.2.50",
+     "same_verse": false,
+     "text": "acikitsitavyākhyāsyāmaitihasāhurātreyādayomaharṣayagadyasūt"
+    },
+    {
+     "len": 54,
+     "verse": "Ni.1.23",
+     "same_verse": false,
+     "text": "avāpunarvasaupravṛtastujvaropetitrayodaśātdivasātsapta"
+    },
+    {
+     "len": 52,
+     "verse": "Ka.6.29",
+     "same_verse": false,
+     "text": "avyākhyāsyāmaitihasāhurātreyādayomaharṣayagadyasūtre"
+    },
+    {
+     "len": 51,
+     "verse": "Ka.4.73",
+     "same_verse": false,
+     "text": "vyākhyāsyāmaitihasāhurātreyādayomaharṣayagadyasūtre"
+    },
+    {
+     "len": 45,
+     "verse": "Ci.2.2",
+     "same_verse": false,
+     "text": "uteuadhyāyeaṣṭāgasagraheciadhyāyecāstivarṇita"
+    },
+    {
+     "len": 43,
+     "verse": "Ka.6.23",
+     "same_verse": false,
+     "text": "vāsākuṭajakūṣmāḍaśatapuṣpāsahācarānityamārd"
+    },
+    {
+     "len": 40,
+     "verse": "Ci.4.59",
+     "same_verse": false,
+     "text": "itihemādriṭīkāyāmāyurvedarasāyaneśvāsahi"
+    }
+   ]
+  },
+  {
+   "A": "Aruṇadatta (Ni/Ci/Ka)",
+   "B": "Hemādri (Ni/Ci/Ka)",
+   "letters_A": 318144,
+   "pct_mula": 0.06,
+   "pct_source": 0.29,
+   "pct_comm": 0.44,
+   "pct_mula_same_verse": 60.2,
+   "pct_source_same_verse": 27.1,
+   "pct_comm_same_verse": 30.5,
+   "runs_comm": 19,
+   "runs_comm_ge100": 3,
+   "examples": [
+    {
+     "len": 222,
+     "verse": "Ni.2.76",
+     "same_verse": true,
+     "text": "ahiṣṇutāpralāpoglānirarucirasthisthetvasthibhedanadoṣapravṛtirurdhvāvaśvāsāgākṣepakūjanamatardāhobahiśailyaśvāsohinmācamajagetamasodarśanamarmachedanastabdhamedtāśukrapravṛtirmṛtyuścaagateśukrasaśrayeutarotaradusādhyāpacāt"
+    },
+    {
+     "len": 129,
+     "verse": "Ni.2.79",
+     "same_verse": false,
+     "text": "aniṣṭhāsudaśāhādvāruṇeṣutuṣaḍahedvādaśāhevāmṛtyurbhādrapadāsucautarāsudvisaptāhātpraśamorevatīṣucacaturātreṣṭarātrevākṣemamityāha"
+    },
+    {
+     "len": 121,
+     "verse": "Ni.2.79",
+     "same_verse": false,
+     "text": "āhethavāgatepūrvāṣāḍhāsunavametatoyāsutumāsataaṣṭābhirathavāmāsairnavabhirvābhavechivajvarastuśravaṇeyātiśātimekādaśāhata"
+    },
+    {
+     "len": 86,
+     "verse": "Ni.2.76",
+     "same_verse": true,
+     "text": "glānisṛṣṭavarcastvamatardāhobhramastamadāhayagātravikṣepomāsasthemedasisthitekhedotitṛ"
+    },
+    {
+     "len": 79,
+     "verse": "Śā.6.73",
+     "same_verse": false,
+     "text": "aśrīmadbhāgbhaṭaviraciteaṣṭāgahṛdayenidānasthānaśrīmadruṇadataviracitayāsarvāga"
+    },
+    {
+     "len": 74,
+     "verse": "Ni.2.79",
+     "same_verse": false,
+     "text": "śleṣāsumaraṇacireṇāpimaghāsucaavaśyasvāsthyamāpnotidvādaśāhānmṛtonacetphal"
+    },
+    {
+     "len": 72,
+     "verse": "Ni.2.79",
+     "same_verse": false,
+     "text": "āhātkṛtikāsucatrisaptarātrādayavārohiyāmaṣṭarātrataekādaśādvādivasānmṛge"
+    },
+    {
+     "len": 65,
+     "verse": "Ci.22.74",
+     "same_verse": false,
+     "text": "anakalpavyākhyāsyāmaitihasāhurātreyādayomaharṣayagadyasūtrevamana"
+    },
+    {
+     "len": 62,
+     "verse": "Ka.1.34",
+     "same_verse": true,
+     "text": "itairavacūrṇitamālyamāghrāyasukhavametgadhasapatgadhasapatimat"
+    },
+    {
+     "len": 61,
+     "verse": "Śā.6.73",
+     "same_verse": false,
+     "text": "anidānavyākhyāsyāmaitihasāhurātreyādayomaharṣayagadyasūtreath"
+    },
+    {
+     "len": 61,
+     "verse": "Ni.1.23",
+     "same_verse": false,
+     "text": "anidānavyākhyāsyāmaitihasāhurātreyādayomaharṣayagadyasūtreath"
+    },
+    {
+     "len": 61,
+     "verse": "Ci.1.92",
+     "same_verse": true,
+     "text": "tiktakakuṣṭhacikitsitoktaatathāvṛṣaghṛtaraktapitacikitsitokta"
+    },
+    {
+     "len": 57,
+     "verse": "Ni.16.58",
+     "same_verse": false,
+     "text": "asthānaśrīmadruṇadataviracitayāsarvāgasudarākhyavyākhyayā"
+    },
+    {
+     "len": 56,
+     "verse": "Ci.22.74",
+     "same_verse": false,
+     "text": "sthānaśrīmadruṇadataviracitayāsarvāgasudarākhyavyākhyayā"
+    },
+    {
+     "len": 43,
+     "verse": "Ci.2.28",
+     "same_verse": false,
+     "text": "vāsākuṭajakūṣmāḍaśatapuṣpāsahācarānityamārd"
+    },
+    {
+     "len": 42,
+     "verse": "Ci.6.3",
+     "same_verse": false,
+     "text": "chardihṛdrogatṛṣṇācikitsitacarakeciadhyāye"
+    },
+    {
+     "len": 41,
+     "verse": "Ci.22.3",
+     "same_verse": false,
+     "text": "adhyāyeaṣṭāgasagraheciadhyāyecāstivarṇita"
+    },
+    {
+     "len": 40,
+     "verse": "Śā.6.73",
+     "same_verse": false,
+     "text": "samullasitaprathamodhyāyaśrīgaṇeśāyanama"
+    },
+    {
+     "len": 40,
+     "verse": "Ni.4.31",
+     "same_verse": false,
+     "text": "itihemādridīkāyāmāyurvedarasāyaneśvāsahi"
+    }
+   ]
+  },
+  {
+   "A": "Candranandana U.21–22",
+   "B": "Aruṇadatta U.21–22",
+   "letters_A": 6328,
+   "pct_mula": 0.0,
+   "pct_source": 0.0,
+   "pct_comm": 3.3,
+   "pct_mula_same_verse": 0.0,
+   "pct_source_same_verse": 0.0,
+   "pct_comm_same_verse": 0.0,
+   "runs_comm": 3,
+   "runs_comm_ge100": 0,
+   "examples": [
+    {
+     "len": 99,
+     "verse": "U.21.69",
+     "same_verse": false,
+     "text": "adataputraśrīmadaruṇadataviracitāyāmaṣṭāgahṛdayaṭīkāyāsarvāgasudarākhyāyāṣaṣṭheutarasthānemukharoga"
+    },
+    {
+     "len": 58,
+     "verse": "U.21.69",
+     "same_verse": false,
+     "text": "aviracitāyāmaṣṭāgahṛdayasahitāyāṣaṣṭheutarasthānemukharoga"
+    },
+    {
+     "len": 52,
+     "verse": "U.21.69",
+     "same_verse": false,
+     "text": "avyākhyāsyāmaitihasāhurātreyādayomaharṣayagadyasūtre"
+    }
+   ]
+  },
+  {
+   "A": "Aruṇadatta Sū 1928",
+   "B": "Aruṇadatta Sū Parāḍkar",
+   "letters_A": 464692,
+   "pct_mula": 0.13,
+   "pct_source": 0.9,
+   "pct_comm": 54.4,
+   "pct_mula_same_verse": 100.0,
+   "pct_source_same_verse": 99.0,
+   "pct_comm_same_verse": 99.4,
+   "runs_comm": 2140,
+   "runs_comm_ge100": 891,
+   "examples": [
+    {
+     "len": 1314,
+     "verse": "Sū.1.15",
+     "same_verse": true,
+     "text": "tecarasādravyapacabhūtātmakamāśritāyathāpūrvacabalāvahāyoyapūrvoyathāpūrvabalāvahābalaprāpakābalamāvahatiprāpayatītiyāvatasmātsarvebhyomadhurorasaprakarṣeṇadehinābalakarakaṣāyastusarvebhyojaghayabalāvahatatrasvādurmadhuroghṛtaguḍādialolikāmātullagādilavaṇasaidhavāditiktobhūnibādiūṣaṇakaṭukomarīcādik"
+    },
+    {
+     "len": 978,
+     "verse": "Sū.12.56",
+     "same_verse": true,
+     "text": "ikitsitakarmaṇipravartanādṛṣṭirdarśanacikitsāvijñānajāyatenakevalācikitsāśāstrāvagamātkibhūtādṛṣṭikarmaṇisidhistāprakāśayituśīlayasyāsākarmasidhiprakāśinīatradṛṣṭātamāharatnādītyādiādiśabdenasuvarṇahirayādīnāgrahaṇateṣāyatsadasajñānamidaśobhanamidanaśobhanamityavagamastannaśāstrādevajāyatekitarhyabh"
+    },
+    {
+     "len": 938,
+     "verse": "Sū.1.9",
+     "same_verse": true,
+     "text": "amititaiścavātādibhistisraprakṛtayapṛthagbhaveyurhīnamadhyotamāprakṛtiśarīrasvarūpaśukrārtavasthairitiśukrapiturdvitrirbidukāvastharetaṛtaubhavamārtavamāturdvitrirbidukāvasthaśoṇitaśukracārtavacatatratiṣṭhatītiśukrārtavasthāstaistathāvidhairjanmādaugarbhādhānakālejanmaprārabhegarbhādāvityarthananuca"
+    },
+    {
+     "len": 888,
+     "verse": "Sū.12.75",
+     "same_verse": true,
+     "text": "doṣabhedāvidhiyathāvātakṣīṇapitakaphāvatikṣīṇaupitakṣīṇavātakaphāvatikṣīṇaukaphakṣīṇapitavātāvatikṣīṇauvātapitekṣīṇekaphotikṣīṇapitakaphaukṣīṇauvātotikṣīṇavātakaphaukṣīṇaupitamatikṣīṇamekatulyakṣīṇairbhedavidhiṣaṭtāratayavikalpanātkaphakṣīṇapitakṣīṇataravātakṣīṇatamavātakṣīṇakaphakṣīṇatarapitakṣīṇat"
+    },
+    {
+     "len": 756,
+     "verse": "Sū.1.24",
+     "same_verse": true,
+     "text": "etatrajāgalodeśolpodakataruparvatatvenavakṣyamāṇalakṣaṇovātabhūyiṣṭhovātapracuratatrajātauṣadhikhagapuruṣamṛgādayovātapradhānābhavatipracurodakavṛkṣoyonirvātodurlabhātapasonūpaitisacakaphapradhānatajāścauṣadhyādayasnigdhābhavatisādhāraṇapunarubhayalakṣaṇomadhyapatitovyāmiśrarūpasacasamamalovātādisam"
+    },
+    {
+     "len": 736,
+     "verse": "Sū.3.50",
+     "same_verse": true,
+     "text": "raṇatvenaprādhāyācatiktaghṛtasyapūrvamupayāsaasamāsakaraṇacajñāpanārthamnaitānisarvāyavaśyatiktaghṛtādīnitadākāryāṇikitarhideśādyanurodhātkadācitpitavijayāyatiktaghṛtakadācidvirekakadācidvaktamokṣakadācidvayakadācitsakalāyevetivirekastupitavijayārthamavaśyaśaradikāryatathāvasateśleṣmavijayāyavamanav"
+    },
+    {
+     "len": 712,
+     "verse": "Sū.7.65",
+     "same_verse": true,
+     "text": "smādhetokālānatikrameṇasātyatoyāmadvayatrayavāniśinidrābhajetasātyājāgarādardhenasvapnaiṣyatekitarhiyoyāvatakālamucitasvapititasmātkālādardhenaprātasvapyātabhuktavānabhuktesatiasātyagrahaṇenaitadyotayatinasarvasyarātrāvasuprasyajāgaraṇakālādardhenadivāsvapnaiṣyatekitarhiyoyāvatakālamucitasvapititasm"
+    },
+    {
+     "len": 701,
+     "verse": "Sū.1.1",
+     "same_verse": true,
+     "text": "avatariprabhṛtīnātaevamahātaścateṛṣayaścamaharṣayamahatvatajñānātiśayayogātenāyamarthonenakāraṇenānukapayānatuphalākākṣayābhagavataātreyādayomaharṣayobruvannāsmābhisvamatiparikalpitakicidapyatroktakevaladūtasadeśavacanayāyenayugānurūpakramamātroyathākṛtaityarthatathācāsyaivasagrahenamātrāmātramapyat"
+    },
+    {
+     "len": 692,
+     "verse": "Sū.6.64",
+     "same_verse": true,
+     "text": "ājamāsamanabhiṣyadibṛhaṇacaguṇakṛtacātrasāmāyagṛhyatenadravyakṛtadravyakṛtehisāmāyegṛhyamāṇeturagoragādimāsamapipuruṣaśarīradhātormāsākhyasyamāsatvenasamānabhavatītitadapyanabhiṣyadibṛhaṇacasyānnakevalamājamāsaguṇakṛtetusāmāyegṛhīteśarīradhātusāmāyādājamevamāsamanabhiṣyadibṛhaṇacetivaktuyujyatemāsag"
+    },
+    {
+     "len": 688,
+     "verse": "Sū.9.25",
+     "same_verse": true,
+     "text": "īdṛśarasādīnānaisargikabalasvābhāvikośaktietaduktabhavatirasasamabalamapivipākovyapohatirasavipākaucasamabalāvapivīryasvabhāvādapohatietānicasamabalāyapiprabhāvovyapohatītidvayordravyayorasādīnārasavīryavipākānāsāyesatiyadekadravyamayatkarmakuruteyatpunarayadviśiṣṭakarmatatprabhāvajaprabhāvājātamiti"
+    },
+    {
+     "len": 639,
+     "verse": "Sū.7.48",
+     "same_verse": true,
+     "text": "bhavatipathyacānucitaniṣevitabhavatitathādvitīyennakālesarvamapathyayojanīyamevamekenānnakālenāpathyapādotarīkṛtatatastṛtīyepyucitādapathyātpādadvayamapāsyānucitātpathyātpādadvayamupayujyatataścaturthasarvamapathyabhojyapacamecaevamannakāladvayenapathyapādadvayasahitamapathyapādadvayamatarīkṛtatataṣ"
+    },
+    {
+     "len": 610,
+     "verse": "Sū.1.6",
+     "same_verse": true,
+     "text": "vistaratastusasargasannipātakṣayasamatādibhedabhināstāratayaparikalpanayācakalpyamānāānatyanātivikṛtāsvabhāvapracyutādehannatidehapadamatrajīvitopalakṣaṇārthajīvitenavinākurvatītyarthaavikṛtāpunardehavartayatiprāpayativikṛtānādoṣāṇāprāgupayāsasteṣāprakṛtyavasthānenityabhiṣajāyatnavatābhāvyamitisūcan"
+    },
+    {
+     "len": 578,
+     "verse": "Sū.1.6",
+     "same_verse": true,
+     "text": "nadhātusajñayānahyetedhāturūpājātuvirudhatvakurvatedehadhāraṇavardhakatvātetemunināpicarakeṇapūrvadoṣasajñayaivanirdiṣṭātathācatadagrathavāyupitakaphaścoktaśarīredoṣasagrahaitivātapitakaphādoṣāstrayaevasamāsataityevanirdeśekartavyeyadeṣāpṛthagvibhaktayānirdeśakṛtasapradhānatvasyāpanārthabahuvacanāde"
+    },
+    {
+     "len": 574,
+     "verse": "Sū.3.25",
+     "same_verse": true,
+     "text": "kīdṛśasasukhīrāgadveṣādirahitakibhūteṣukānaneṣudakṣiṇadikapravṛtairanilaiśītāniteṣudakṣiṇānilaśīteṣutathāparitasamatājalanityavahatiyāniteṣuābhīkṣyeṇinitathākacitpradeśedṛṣṭaīṣadṛṣṭakacidatighanatvānnaṣṭonadṛśyatesūryoyeṣūpavaneṣutāyevateṣutathāmaṇīnāvajramarakatādīnākuṭimāniviśiṣṭābhuvastābhikātiśo"
+    },
+    {
+     "len": 569,
+     "verse": "Sū.1.31",
+     "same_verse": true,
+     "text": "agacatuṣṭayeparipūrṇesatigraheṣvanuguṇeṣvitigrahāsūryādayasteṣvanuguṇeṣvanukūlarāśisthiteṣuśobhanasthānagateṣusatsuekadoṣamārgaitidoṣaścamārgaścadoṣamārgamekadoṣamārgayasyasatathoktadoṣovātādimārgastrividhaśākhādirvakṣyamāṇobāhyābhyataramadhyabhedenatenaikenavātādīnāmayatamenadoṣeṇayojātonadvābhyātr"
+    },
+    {
+     "len": 554,
+     "verse": "Sū.1.12",
+     "same_verse": true,
+     "text": "etaduktabhavatidvayosvapramāṇādhikayokṣīṇayorvāsayogasasargatrayāṇādoṣāṇāvṛdhānākṣīṇānāvāsayogasannipātarasādayasaptadhātusajñāśarīradhāraṇādhātavastecadūṣyāvātādibhirdūṣyataitidūṣyāyasmādhātādīnādūṣaṇasvabhāvatvādyādoṣasajñāsāvarthasajñādūṣayatītidoṣāatovaśyatedūṣyamapekṣatekarmavinākartukriyāyāasa"
+    },
+    {
+     "len": 546,
+     "verse": "Sū.1.6",
+     "same_verse": true,
+     "text": "āviṣātmikāviṣeṇāśucamaraṇesabhāvyamānerasāyanopayogoyuktaitirasāyanacikitsāathavāviṣasyarasāyanajeyatvādrasāyanakathanaprastāvatatonataravājīkaraṇasyabharaṇenaprastāvatathācādhītegrathakṛtvājīkaraṇamavichetsatataviṣayīpumānitirasāyanasyapaścādityarthayatrālpaduṣṭaretasātadāpyāyanaprasādopajananarūpā"
+    },
+    {
+     "len": 546,
+     "verse": "Sū.16.35",
+     "same_verse": true,
+     "text": "kṣaṇetilaghitasyalakṣaṇakāśyādikavedyamsnigdhaścāsaudravoṣṇadhavotharasaścatabhuktayasasnigdhadravoṣṇadhavotharasabhukdhavotharasojāgaladeśamāsasamudbhūtorasamāsarasasyasvabhāvataevasnigdhadravatvātsnigdhadravaprahaṇamadhikayogāyetivedyamuṣṇamubhayathāvīryatognisayogācaevabhūtapuruṣapūrvasnigdhonata"
+    },
+    {
+     "len": 535,
+     "verse": "Sū.9.1",
+     "same_verse": true,
+     "text": "karmaguṇāśrayitvasamavāyikāraṇatvāniyadyapisarvāṇisarvasmidravyenavidyatetathāpiyadyatrasabhavatitatratenatasyadravyasyadravyatvakalpyatadyathāmanasakarmaguṇāśrayitvenavācyādīnātukarmaguṇāśrayitvenasamavāyikāraṇatvenacanavākāśādīnikāraṇadravyāṇītikathamuktayāvatākāśasyadravyatvamevanāstītikecitātrūm"
+    },
+    {
+     "len": 531,
+     "verse": "Sū.1.1",
+     "same_verse": true,
+     "text": "etītyāyusatatayātītyarthaevavidhagatvarasvabhāvamapihitāhāravihārasevādibhirahitavarjanenacakathametatsthirībhavedityevakāmayateyeteāyuṣkāmātebhyohitaāyuṣkāmīyasapunarāyurvedāgamādiprakaraṇasamudāyaāyuṣkāmayamānenetyādikaāyuṣkāmīyaitiisusosāmarthyeitipādeśatasmaihitamitichaāyuṣkāmīyaśabdodhyāyaviśeṣ"
+    },
+    {
+     "len": 523,
+     "verse": "Sū.9.28",
+     "same_verse": true,
+     "text": "airmahābhūtaistadāśrayāyapidravyāyārabdhānitānirasādisamānapratyayārabdhāyucyatetānicayathāyathatatkarmarasādyanuguṇasāmāyātkurvateyathākṣīrekṣuśarkarādīnikānicitpunastadāśritarasādisamārabhakamahābhūtāyayānitadāśrayadravyārabhakāyayānicamahābhūtānitairārabdhānitānivicitrapratyayārabdhānidravyāṇieta"
+    },
+    {
+     "len": 508,
+     "verse": "Sū.7.43",
+     "same_verse": true,
+     "text": "alākāvatsadyojīvitaharāpatrāḍhyomayūrahārītasyapakṣiviśeṣasyamāsahāridraśūlakeprotamāsaktacatatpācitacahāridrāgnināsadyojīvitahetitairevavairodhikakupitadoṣapratipakṣabhūtairdravyaipūrvaprathamayāśarīrasyābhisaskṛtisācavirudhāhārakṛtevikārepraśastetiyathāmākṣikaharītakyādināpitaśleṣmaharaṇauṣadhenas"
+    },
+    {
+     "len": 504,
+     "verse": "Sū.9.1",
+     "same_verse": true,
+     "text": "titadidamanavagatapadārthasvarūpāṇāvilapanatatoyatrarūpatatrāvaśyasparśonatuyatrasparśastatrāvaśyarūpatasmānnanabhorūpavannacasatatrocyateparamārthadarśibhiryadgupādāyotpatikathyatetadastiyathāpṛthivyādiuktacaakṣarātsvatatovāyustasmātejastatojalamudakātpṛthivījātābhūtānāmevasabhavaititasmādākāśadrav"
+    },
+    {
+     "len": 499,
+     "verse": "Sū.1.1",
+     "same_verse": true,
+     "text": "yaivatathācakākādayopitatsādhanopayogādharmeṇatatphalenasabadhyateyajñiyāivapaśavastadevamāyuṣodharmasādhanatvasthitasabadhābhidheyautūktāvevananusatyevāyāyapimaharṣipraṇītāyāyurvedatatrāṇikimanenatatreṇakṛtenetiatrabrūmaaparatatrāṇāsāvadyatvādidamucyateayānihitatrāṇisadoṣāṇitathāhiyadetatāvadbhagav"
+    },
+    {
+     "len": 499,
+     "verse": "Sū.1.2",
+     "same_verse": true,
+     "text": "onurajyateititadetatsajñāmātreṇasukhanatvatyatamitipradarśayitusukhasajñeṣvitimuninoktamātyatikasukhamokṣākhyayatranadukhānāśleṣateṣāsādhanamupāyodharmārthamukhasādhanambrahmetyādibrahmāyuṣovedasmṛtvāprajāpatidakṣamajigrahadavabodhayatsmṛtvetyanenaitadgamayatibrahmaṇasmartṛtvamevātranakartṛtvamnitya"
+    }
+   ]
+  }
+ ],
+ "parad_chapters": [
+  "Ci.1",
+  "Ci.2",
+  "Ci.22",
+  "Ci.3",
+  "Ci.4",
+  "Ci.5",
+  "Ci.6",
+  "Ci.7",
+  "Ka.1",
+  "Ka.2",
+  "Ka.3",
+  "Ka.4",
+  "Ka.5",
+  "Ka.6",
+  "Ni.1",
+  "Ni.16",
+  "Ni.2",
+  "Ni.3",
+  "Ni.4",
+  "Ni.5",
+  "Ni.6",
+  "Śā.6"
+ ]
+}
