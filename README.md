@@ -85,6 +85,12 @@ Claude retrieves parallels via `/primary/` (semantic search across all canon lan
 
 Claude resolves the description to a DharmaNexus text via the offline matcher, then uses DharmaNexus's intertextuality layer to find every precomputed overlap between that text and the rest of the corpus: which works it shares material with (and how much), where individual verses travel across collections, and which parallels are cross-language transmissions. It writes a structured report to `output/intertextuality/<work>.md`. Where philology drills *into* a passage, this maps *outward* from a whole text — the two hand off to each other at the variants they uncover.
 
+## Starting from a scan
+
+1. Run `/ocr scans/mytext.pdf` — a PDF or a page image (JPEG, PNG, WebP).
+
+Claude sends the scan to DharmaMitra's OCR (BDRC's Yigdzin model for Tibetan pecha, modern print and dbu med; MITRA's Surya fine-tune for Sanskrit and other Indic scripts), checks the first page against the image, and writes the text to `sources/` with the right language suffix, ready for `/translate`. Ask for Wylie or IAST if you want transliteration. A page takes a second or two; very long PDFs are sent in parts.
+
 ## Other commands
 
 - `/find-parallels <text>` — search the corpus for parallels of a given passage or phrase.
@@ -99,7 +105,7 @@ Claude resolves the description to a DharmaNexus text via the offline matcher, t
 ├── .claude/
 │   ├── settings.json            # allowlist + SessionStart hook that builds the corpus index
 │   ├── agents/                  # translator, research-translator, document-translator, philologist, intertextual-researcher, corpus-searcher, reference-reader
-│   └── commands/                # /translate, /research-translate, /document-translate, /find-parallels, /critical-edition, /intertextuality, /identify-text, /lookup-segment
+│   └── commands/                # /translate, /research-translate, /document-translate, /find-parallels, /critical-edition, /intertextuality, /ocr, /identify-text, /lookup-segment
 ├── scripts/                     # curl wrappers + the local text identifier
 ├── sources/                     # ← drop source texts here
 ├── references/                  # ← drop glossaries / prior translations here
@@ -110,7 +116,7 @@ Claude resolves the description to a DharmaNexus text via the offline matcher, t
 
 ## API endpoints
 
-All public, JSON in / JSON out, synchronous:
+All public, JSON in / JSON out, synchronous (OCR takes a file and runs as a job):
 
 | Endpoint | Purpose | Wrapper | Latency |
 | --- | --- | --- | --- |
@@ -119,6 +125,7 @@ All public, JSON in / JSON out, synchronous:
 | `POST /api-db/matches/` | Every precomputed parallel for given segmentnrs | `./scripts/nexus.sh matches` | 1–5 s |
 | `GET /api-db/menudata/` | The corpus map for a language (collections → files) | `./scripts/nexus.sh menu` | 0.3–2 s |
 | `POST /api-db/table-view/table/` | A whole text's intersection with the rest of the corpus | `./scripts/nexus.sh table` | 1–5 s |
+| `POST /ocr/` (+ `GET /ocr/status/<id>`) | OCR of a scanned PDF or image, as a job | `./scripts/ocr.sh` | a few seconds per page |
 | `GET dictionary.dharmamitra.org/api/summary` | MITRA dictionary entry (senses, attested renderings, usage) | `./scripts/research.py dict` | 0.2–2 s |
 
 Text identification (`./scripts/identify-text.py`) runs offline against the cached corpus map. Full reference and field schemas in `CLAUDE.md`.
