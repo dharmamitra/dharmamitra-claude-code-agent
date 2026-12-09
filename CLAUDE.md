@@ -1,7 +1,7 @@
 # DharmaMitra Agent Starterpack — Project Context
 
 This folder is a starter project for using Claude Code with the **DharmaMitra**
-and **DharmaNexus** APIs to do three things on classical Asian Buddhist texts:
+and **DharmaNexus** APIs to do three things on classical Asian Buddhist texts (and to OCR scans of them first, see the OCR section):
 
 1. **Translation** — multi-witness machine translation of canonical passages
    (Tibetan, Chinese, Pali, Sanskrit → English / German / …) with the user's
@@ -144,6 +144,39 @@ The `--trim` flag on `primary-search.sh` does this for you, or pipe through
 `segmentnr` prefixes are reliable: `BO_` Tibetan, `SA_` Sanskrit, `PA_` Pali,
 `ZH_` Chinese. Use `src_link` verbatim when citing — don't construct your own
 URL.
+
+---
+
+## OCR (`api-search/ocr`)
+
+When the user's source is a scan rather than text, `./scripts/ocr.sh` turns a PDF or a page image into
+text first. It is the same OCR as on dharmamitra.org: unauthenticated, and run as a job on the server.
+
+```bash
+./scripts/ocr.sh scan.pdf --out sources/mytext.bo.txt
+./scripts/ocr.sh edition.pdf --model surya-mitra --iast --out sources/mytext.sa.txt
+```
+
+| Option | Meaning |
+| --- | --- |
+| `--model auto` (default) | Looks at the pages and picks one of the two below |
+| `--model bdrc-mitra` | Tibetan: pecha and modern print, dbu can and dbu med (BDRC's Yigdzin model) |
+| `--model surya-mitra` | Sanskrit and other Indic-script print (MITRA's fine-tune of Surya) |
+| `--wylie` / `--iast` | Transliterate Tibetan to Wylie / Devanagari to IAST in the output |
+| `--instruction TEXT` | Free-form note to the OCR, at most 1000 characters |
+| `--out FILE` | Where the text goes (default: stdout) |
+
+Under the hood: `POST /ocr/?model=…` with the file as multipart field `file` answers `202 {"job_id"}`;
+`GET /ocr/status/<job_id>` gives `status` (`queued`, `processing`, `completed`, `failed`, `cancelled`),
+`pages_processed`, `total_pages`, and on completion either `result.extracted_text` or
+`result_download: true`, in which case the text is at `GET /ocr/result/<job_id>`. `POST /ocr/cancel/<job_id>`
+stops a job. The script does all of this and prints page progress.
+
+Limits: one PDF, JPEG, PNG or WebP per request; a page limit per request (the site names 200 pages for
+Tibetan; past it the job fails with a message naming the limit: split the PDF); two running jobs per
+network address and a daily quota (HTTP 429: wait, do not retry in a loop). Allow 1 to 3 seconds per page. The scan is uploaded to the server, so ask first when the user
+has called the material confidential. The output is machine transcription: check a page against the image
+before translating from it.
 
 ---
 
@@ -325,6 +358,13 @@ Use this when you have a citation and want the surrounding text. Note: this
 endpoint returns the matched segment only, not adjacent context. For
 before/after, you'd need a passage-detail endpoint that isn't in this kit.
 
+### From a scan (`/ocr`)
+
+1. Run `./scripts/ocr.sh <scan> --out sources/<work>.<lang>.txt` (split PDFs over about 200 pages and
+   run the parts one after another).
+2. Compare the first page of the output with the page image; if it is poor, name the other model.
+3. Carry on with the translation, philology or intertextuality workflow on the text in `sources/`.
+
 ---
 
 ## Defaults you should follow
@@ -337,6 +377,7 @@ before/after, you'd need a passage-detail endpoint that isn't in this kit.
 - `target_language`: always a label string (`"english"`, not `"en"`).
 - Always pipe `/primary/` responses through `--trim` before reading the JSON — the `vector` field will otherwise wreck your context window.
 - Cite using the returned `src_link`. Don't construct DharmaMitra URLs.
+- OCR: leave `--model` on `auto`, write the text to `sources/<work>.<lang>.txt`, and run the parts of a split PDF one at a time.
 - Intertextuality: resolve a title to a `filename` with `identify-text.py` and **confirm it by `displayName`** before any `nexus.sh` call. Always run `nexus.sh table` with `--agg` first, then drill.
 
 ## Anti-patterns
@@ -348,6 +389,7 @@ before/after, you'd need a passage-detail endpoint that isn't in this kit.
 - Don't strip `summary` from `/primary/` results before triage; it's often the only signal that a hit is a quotation in a commentary vs. the canonical text itself.
 - Don't read an empty `nexus.sh table` result as "no intertextual relationship" — not every text's overlaps are precomputed, and a mistyped filter `filename` silently returns 0. Confirm the ID, then fall back to the root text or to `matches` / `/primary/` on its segments.
 - Don't draw a count or a yes/no from a non-`--all` `table` — bare results are page 0 only (100 rows) and can undercount by 10×. Census with `--all`, or filter server-side with `--include-files <B> --all`.
+- Don't translate from OCR output you have not compared with the page image, and don't start several `ocr.sh` runs at once: the server allows two jobs per network address.
 - Don't dump every row of a large `table` result into the report — lead with the `--agg` shape, then quote the parallels that carry the argument.
 
 ## Folder layout
@@ -355,9 +397,9 @@ before/after, you'd need a passage-detail endpoint that isn't in this kit.
 ```
 .claude/
   agents/        — specialised subagents (translator, research-translator, document-translator, philologist, intertextual-researcher, …)
-  commands/      — slash commands (/translate, /research-translate, /document-translate, /find-parallels, /intertextuality, /identify-text, …)
+  commands/      — slash commands (/translate, /research-translate, /document-translate, /find-parallels, /intertextuality, /ocr, /identify-text, …)
   settings.json  — permissions allowlist + SessionStart hook that builds the corpus index
-scripts/         — wrapper scripts: cat-translate.sh, primary-search.sh, nexus.sh (intertextuality),
+scripts/         — wrapper scripts: cat-translate.sh, primary-search.sh, nexus.sh (intertextuality), ocr.sh (scans to text),
                    research.py (search + dictionary tools with per-paragraph budgets),
                    identify-text.py + build-corpus-index.py + setup.sh (local text ID)
 sources/         — user drops source texts here (one file per language)

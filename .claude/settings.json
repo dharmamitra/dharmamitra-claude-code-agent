@@ -5,6 +5,7 @@
       "Bash(./scripts/primary-search.sh:*)",
       "Bash(./scripts/trim-primary.sh:*)",
       "Bash(./scripts/nexus.sh:*)",
+      "Bash(./scripts/ocr.sh:*)",
       "Bash(./scripts/research.py:*)",
       "Bash(./scripts/gemini-translate.py:*)",
       "Bash(python3 scripts/research.py:*)",
